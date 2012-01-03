@@ -34,6 +34,19 @@ Willie recognizes the following commands:
 | .duck | .duck Hank Green | Show the first Duck Duck Go result |
 | .search | .search Vlogbrothers | Show the first Google, Bing, and Duck Duck Go results |
 | .suggest | .suggest vlog | Suggest possible searches starting with the given letters |
+| .seen | .seen Embolalia | Says when the user was last seen active |
+| Willie, tell<br>Willie, ask | Willie, tell Embolalia I love his bot. | Tells the user the message the next time they're seen |
+| Willie, [] <>? | Willie, Parlez-vous français?<br>Willie, fr Parlez-vous français? | Attempts to translate the message, optionally using the specified language |
+| .mangle | .mangle bananas are a tasty fruit | Retranslates message until it's meaningless |
+| .twit | .twit NerdfighteriaIRC | Shows the user's last Twitter message |
+| .twitinfo | .twitinfo NerdfighteriaIRC | Shows twitter stats on the user |
+| .tweet | .tweet message | Tweets the message from @IRCWillie |
+| .tweetwatcher | .tweetwatcher on<br>.tweetwatcher off | Starts or stops watching for new tweets from John and Hank |
+| .bit | .bit http://bit.ly/t1BRlv | Shows statistics on a bit.ly URL (not currently working) |
+| .val | .val http://nerdfighteria.net | Checks a webpage using the W3C Markup Validator. |
+| .weather | .weather KALB<br>.weather London | Shows weather for a location |
+| .whois | .whois Tyrope | Shows /whois information for the user |
+| .wik | .wik Baarle-Nassau | Links to, and shows an excerpt of, a Wikipedia article |
+| .w | .w defenestration | Looks up a word on Wiktionary |
 
-
-Other things: lengthen DFT.BA, note last url by user, responds to a few pings,
+Other things: lengthen DFT.BA, note last url by user, responds to a few pings, shows title of a url, shows youtube info
