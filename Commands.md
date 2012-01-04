@@ -25,7 +25,6 @@ Willie recognizes the following commands:
 | .isup | .isup embolalia.net | Asks isup.me if the given site is available |
 | .o | .o ud ffs | Uses <a href="https://github.com/nslater/oblique/wiki">Oblique</a> |
 | .snippit | ??? | I'll be perfectly honest here: I'm not sure yet what this does |
-| Willie, reload | Willie, reload calc<br>Willie, reload * | Reloads one or all modules |
 | .in | .in 3 hours Go to class | Reminds the user of something after a given time |
 | .g | .g John Green | Show the first Google result |
 | .gc | .gc Hank Green | Show the total number of Google results |
@@ -48,5 +47,51 @@ Willie recognizes the following commands:
 | .whois | .whois Tyrope | Shows /whois information for the user |
 | .wik | .wik Baarle-Nassau | Links to, and shows an excerpt of, a Wikipedia article |
 | .w | .w defenestration | Looks up a word on Wiktionary |
+| .join | .join #YourPants<br>.join #secret password | Make Willie join the specified channel, with the given password (optional) |
+| .part | .part #YourPants | Make Willie leave the specified channel |
+| .quit | .quit | Make Willie quit (owner only) |
+| .msg | .msg #YourPants Hello!<br>.msg Tyrope Hello! | Send a message to the given channel or user |
+| .me | .me #YourPants barks<br>.me Tyrope barks | Send an ACTION (/me) to the given channel or user |
+| .mode | .mode +B<br>.mode -B | Sets the given mode on Willie |
+| .raw | untested | Send raw output. Completely untested. |
+| .blocks | untested | Has something to do with blocking users |
+| .op | .op<br>.op Tyrope | Gives ChanOps to specified user, or user who sent command |
+| .deop | .deop<br>.deop Tyrope | Removes ChanOps from specified user, or user who sent command |
+| .voice | .voice<br>.voice Embolalia | Gives Voice to specified user, or user who sent command |
+| .devoice | .devoice<br>.devoice Embolalia | Removes Voice from specified user, or user who sent command |
+| .kick | .kick Tyrope<br>.kick Tyrope reason | Kicks the user, with the reason (if given) |
+| .ban | .ban Embolalia!*@* | Bans the given hostmask |
+| .unban | .unban Embolalia!*@* | Unbans the given hostmask |
+| .quiet | .quiet Embolalia | Quiets the specified user |
+| .unquiet | .unquiet Embolalia | Quiets the specified user |
+| .kickban | .kickban Embolalia Embolalia!*@* reason | Kicks and bans a user and hostmask with the reason |
+| .topic | .topic Cats: Are they cute enough? | Changes the topic of a channel |
+| .off<br>.on | .off<br>.on | Turns certain AI functions on or off |
+| .bomb<br>.cutwire | .bomb Tyrope<br>.cutwire blue | Shove a bomb down a user's pants, and watch them try to defuse it |
+| .<>meter | .awesomemeter Tyrope | Says the user is a pseudorandom percent <whatever> |
+| .tex | .tex x² | Render a string in LaTeX |
+| .nws | .nws 43210<br>.nws Franklin, Ohio | Look up weather alerts, warnings, and watches for the given US ZIP code or county |
+| .osu | .osu | Shows if classes have been canceled at the Ohio State University |
+| .office | .office | Attempts to determine if anyone is in the OSU Open Source Club office |
+| .q | .q | Shows a random quote |
+| .rand | .rand 100 200 | Shows a random number between the two given |
+| Willie, reload | Willie, reload calc<br>Willie, reload *<br>Willie, reload ALL THE THINGS | Reloads one or all modules |
+| Willie, update | Willie, update calc | Pulls all changes from the Git repository, and reloads the given module |
+| .roulette<br.roulette-stop | .roulette<br>.roulette-stop | Play or stop a game of Russian Roulette |
+| .class | .class OSU CSE 360 | Look up a class with Schedulizer |
+| .addpoint<br>.rmpoint | .addpoint<br>.rmpoint Embolalia | Add or remove a karma point |
+| .scores | .scores | Lists all users and their karma scores |
+| .setpoint | .setpoint #YourPants Tyrope 16 2 | Set a user's karma points |
+| .rmuser | .rmuser Embolalia | Remove a user from the karma database |
+| .slap | .slap Tyrope | Attacks a user |
+| .southpark | .southpark times | Shows upcoming episodes of South Park (use cleartimes and clearnewep to clear cache) |
+| .tld | .tld nl | Shows information on an Internet Top Level Domain |
+| .twss | .twss | Says a random "That's what she said" joke. Will also respond to a joke when said in channel |
+| .uno-help | .uno-help | Links to https://github.com/myano/jenni/wiki/Uno, where you can learn how to use the UNO feature |
+| .version | .version | Shows the current version of jenni that is running |
+| .why | .why | Gives a random, meaningless answer to "why?" |
+| .yp | .yp jacnoc | Shows a link to a YourPants user's profile |
+| .ning | .ning embolalia | Shows a link to a Nerdfighter Ning user profile |
+| .chanstat | .chanstat | Shows a link to the #YourPants channel stats |
 
-Other things: lengthen DFT.BA, note last url by user, responds to a few pings, shows title of a url, shows youtube info
+Other things: lengthen DFT.BA, note last url by user, makes a few clever responses to a couple things, shows title of a url, shows youtube info, autorejoin when kicked, verifies that members of Admin list are identified with NickServ (untested), set mode +B on connect, 
