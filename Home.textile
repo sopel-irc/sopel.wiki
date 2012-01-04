@@ -1,63 +1,16 @@
-<font size="+3">Welcome to the jenni wiki!</font>
-
-<font size="+2">A Quick Introduction</font>
-An IRC bot written in python and originally created by Sean B. Palmer. Forked by Michael Yanovich of the Ohio State University Open Source Club.
-
-<font size="+2">Getting Started</font>
-<a href="https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module">How to create a module of your own for Jenni/Phenny.</a>
-
-<a href="http://github.com/myano/jenni/wiki/Uno">Jenni UNO help.</a>
-
-<a href="https://github.com/myano/jenni/wiki/IRC-String-Formatting">IRC String Formatting.</a>
-
-<font size="+2">Features</font>
-
-These are the ones from the original project by Sean B. Palmer.
-
-    * .beats - Returns the current internet time
-    * .bytes <str> - Return the byte representation of <str>.
-    * .char <seq> - Get info about a sequence.
-    * .u <regexp> - Search for a particular Unicode codepoint.
-    * .ety <word> - Return a word's etymology.
-    * .g <query> - Google for <query> and return the top result.
-    * .calc <query> - Return the Frink calc for <query>.
-    * .gc <query> - Return the Googlecount for <query>.
-    * .head <URI> - Perform an HTTP HEAD on URI.
-    * phenny: "<phrase>"? - Translate <phrase>
-    * tell <nick> <blargh> - I'll remind nick about blargh.
-    * .seen <nick> - Reports when <nick> was last seen.
-    * .t [ <timezone> ] - Returns the current time
-    * .tock - Return the time from the USNO Master Clock.
-    * .val <URI> - Validate <URI> using validator.w3.org.
-    * .dict <word> - Returns the definition of <word>.
-    * .weather <ICAO> - Show the weather at airport with the code <ICAO>.
-    * .wik <term> - Except information about <term> from Wikipedia.
-
-Added by this project.
-    * .uno - Start a game of uno. More commands and how to play included in the source.
-    * .ask - Ask phenny a yes or no question, and she'll respond randomly with yes or no. Also if you give her a list of items separated by ' or ' she'll randomly choose one of them.
-    * s/misspelled word/correctly spelled word - Phenny will help say what you meant to say.
-    * .addpoint <nick> - Give a point to a user. 
-    * .rmpoint <nick> - Remove a point for a given user.
-    * .scores - Show the scores phenny currently has a record of.
-    * .q - Randomly displays a quote.
-    * .why - Randomly display a sentence that tries to explain 'why'. 
-    * .xkcd - Randomly generates a valid URL for an xkcd item.
-
-<b>ai.py</b>, <b>resp.py</b>, <b>school.py</b>, and <b>twit.py</b>, are a bit more involved because they don't specifically have a "command" that triggers them. 
-
-<b>ai.py</b> - This is the "artificial intelligence module." This module tries to provide some interaction with phenny. If you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
-
-<b>resp.py</b> - This is the "phenny response module." This module has the most annoying features that use to be included in ai.py. As above, if you want a bot that only responds when spoken to, you might want to disable this module or just delete it.
-
-<b>school.py</b> - This feature parses schedulizer.com for classes schedule. To utilize this feature use the command .school. However, at the moment it does not work. <i>This feature has been disabled for the time being.</i>
-
-<font size="+2">Security</font>
-
-If you give phenny OP status she can moderate the channel as far as giving people voice and op status. As of the current set up only the admin listed in phenny can give OP status to other people. These features were created by Alek Rollyson from the Open Source Club at The Ohio State University.
-
-* .voiceme - Gives the user + voice
-* .devoiceme - Removes voice for current user.
-* .voice <user> - Gives "user" voice (only used for admin).
-* .opme - Gives OP status to who requests it. (only works for admin).
-* .op <user> - Gives OP status to "user". (only works for admin).
+#Welcome to the Nerdfighteria Bot Wiki!
+<a href="http://nerdfighteria.net">Nerdfighteria.net</a>, and especially #YourPants, is hope to a number of bots. The biggest one is Willie, which runs the code in this repository. For the sake of convenience, the other bots are documented here as well.
+##Willie
+<i>See: <a href="https://github.com/embolalia/jenni/wiki/Commands">Commands</a></i>
+Willie is a general-purpose IRC bot based on SBP's <a href="https://github.com/sbp/phenny">phenny</a> and myano's <a href="https://github.com/myano/jenni">jenni</a>. It is written in Python, primarily version 2.7.
+##Hangman Executioner
+Executioner is a bot that allows you to play a game of Hangman in #Hangman. It is written and maintained by Tyrope.
+##Mafia
+A (currently broken) game of mafia. More information at <a href="http://mafia.nerdfighteria.net>mafia.nerdfighteria.net</a>
+##IdleRPG
+Play IdleRPG. See more information at <a href="http://idle.nerdfighteria.net/">idle.nerdfighteria.net</a>
+##HelpBot
+A bot for facilitating admins with helping users. Written and maintained by Tyrope.
+##Developing
+New bots are welcome at any time on Nerdfighteria.net, as long as they do not break the <a href="http://nerdfighteria.net/?page_id=11">network rules</a> and use the +B mode.
+Additionally, if you'd like to develop for Willie, you can follow myano's guide to <a href="https://github.com/myano/jenni/wiki/How-to-create-a-phenny-module">creating a module</a>. If you intend to have your features incorporated back into Willie, please see the module standards (coming).
