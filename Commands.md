@@ -40,7 +40,7 @@
 | .yp | .yp jacnoc | Shows a link to a YourPants user's profile |
 | .ning | .ning embolalia | Shows a link to a Nerdfighter Ning user profile |
 | .chanstat | .chanstat | Shows a link to the #YourPants channel stats |
-
+| .fml | .fml | shows a random entry/message from fmylife.com |
 ## Advanced commands
 These commands do something a little more specific or complicated.
 
