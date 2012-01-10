@@ -37,7 +37,7 @@
 | .slap | .slap Tyrope | Attacks a user |
 | .version | .version | Shows the current version of jenni that is running |
 | .why | .why | Gives a random, meaningless answer to "why?" |
-| .yp | .yp jacnoc | Shows a link to a YourPants user's profile |
+| .yp | .yp joshua | Shows a link to a YourPants user's profile |
 | .ning | .ning embolalia | Shows a link to a Nerdfighter Ning user profile |
 | .chanstat | .chanstat | Shows a link to the #YourPants channel stats |
 | .fml | .fml | shows a random entry/message from fmylife.com |
