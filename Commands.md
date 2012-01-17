@@ -23,8 +23,8 @@
 | Willie, tell<br>Willie, ask | Willie, tell Embolalia I love his bot. | Tells the user the message the next time they're seen |
 | Willie, [] <>? | Willie, Parlez-vous français?<br>Willie, fr Parlez-vous français? | Attempts to translate the message, optionally using the specified language |
 | .mangle | .mangle bananas are a tasty fruit | Retranslates message until it's meaningless |
-| .twit | .twit NerdfighteriaIRC | Shows the user's last Twitter message |
-| .twitinfo | .twitinfo NerdfighteriaIRC | Shows twitter stats on the user |
+| .twit | .twit NerdfighterIRC | Shows the user's last Twitter message |
+| .twitinfo | .twitinfo NerdfighterIRC | Shows twitter stats on the user |
 | .tweet | .tweet message | Tweets the message from @IRCWillie |
 | .weather | .weather KALB<br>.weather London | Shows weather for a location |
 | .wik | .wik Baarle-Nassau | Links to, and shows an excerpt of, a Wikipedia article |
