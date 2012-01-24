@@ -6,6 +6,7 @@
 | .t | .t<br>.t MST | Displays the time in the given time zone (or GMT, if none is given) |
 | .shorten | .shorten http://embolalia.net<br>.shorten http://embolalia.net yourcode | Shortens with DFT.BA, using a custom code (if provided) |
 | .ety | .ety word | Looks up the etymology of a word |
+| .urban | .urban DFTBA | Looks up the urban dictionary definition of a word |
 | s/ | s/find/replace<br>Embolalia: s/find/replace | Repeats the last thing you or the specified user said, with the first argument replaced by the second |
 | Willie, help <>? | Willie, help calc? | Shows help information for a command |
 | .commands | .commands | Shows a list of Willie's commands |
