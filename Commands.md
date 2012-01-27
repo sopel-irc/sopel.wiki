@@ -19,6 +19,7 @@
 | .bing | .bing John Green | Show the first Bing result |
 | .duck | .duck Hank Green | Show the first Duck Duck Go result |
 | .search | .search Vlogbrothers | Show the first Google, Bing, and Duck Duck Go results |
+| .yt<br>.youtube | .yt Vlogbrothers<br>.youtube Vlogbrothers | Show the first YouTube search result's video information |
 | .suggest | .suggest vlog | Suggest possible searches starting with the given letters |
 | .seen | .seen Embolalia | Says when the user was last seen active |
 | Willie, tell<br>Willie, ask | Willie, tell Embolalia I love his bot. | Tells the user the message the next time they're seen |
