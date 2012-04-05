@@ -38,6 +38,7 @@
 | .w | .w defenestration | Looks up a word on Wiktionary |
 | .yp | .yp joshua | Shows a link to a YourPants user's profile |
 | .yt<br>.youtube | .yt Vlogbrothers<br>.youtube Vlogbrothers | Show the first YouTube search result's video information |
+| .ytlast<br>.ytnew | .ytlast vlogbrothers<br>.ytnew hankgames | Show the information of the latest video on the specified youtube channel |
 | .<>meter | .awesomemeter Tyrope | Says the user is a pseudorandom percent <whatever> |
 | s/ | s/find/replace<br>Embolalia: s/find/replace | Repeats the last thing you or the specified user said, with the first argument replaced by the second |
 | Willie, help! | Willie, help! | Shows a brief help message |
