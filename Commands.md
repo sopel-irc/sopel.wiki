@@ -4,7 +4,7 @@
 | .bing | .bing John Green | Show the first Bing result |
 | .bomb<br>.cutwire | .bomb Tyrope<br>.cutwire blue | Shove a bomb down a user's pants, and watch them try to defuse it |
 | .calc<br>.c | .calc 1+1 | Calculates with Google Calculator |
-| .chanstat | .chanstat | Shows a link to the #YourPants channel stats |
+| .chanstat<br>.chanstats | .chanstat | Shows a link to the #YourPants channel stats |
 | .commands | .commands | Shows a list of Willie's commands |
 | .dice| .dice 1d20+5| Roll a dice using common d20 notation. (supported symbols: dD()+-*/) |
 | .duck | .duck Hank Green | Show the first Duck Duck Go result |
