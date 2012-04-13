@@ -8,3 +8,4 @@ Jenni can be run with no third-party modules. However, some of the addons do req
 * [feedparser](https://code.google.com/p/feedparser/) - nws
 * [pytz](https://launchpad.net/pytz) - remind
 * [lxml](https://github.com/lxml/lxml) - xkcd
+* [reddit](https://github.com/mellort/reddit_api) - reddit-info
