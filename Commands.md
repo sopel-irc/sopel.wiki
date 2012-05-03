@@ -4,7 +4,7 @@
 
 <a href="#settings_commands">Settings commands</a>**
 
-## Basic Commands <a #settings_commands
+## Basic Commands <a name="#settings_commands">
 | Commands | Example | Purpose |
 | ------- | ------- | ------- |
 | .bing | .bing John Green | Show the first Bing result |
