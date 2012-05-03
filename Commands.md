@@ -61,6 +61,14 @@ These commands do something a little more specific or complicated.
 | .u | .u ‽<br>.u interrobang<br>.u 203d | Shows information on a Unicode character |
 | .val | .val http://nerdfighteria.net | Checks a webpage using the W3C Markup Validator. |
 
+
+## Settings commands
+Willie can give you weather and time information based on the location you specify.
+
+To specify your location for **weather**, say "Willie, I live near ICAO", without quotes and substituting ICAO with the <a href="https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization_airport_code">ICAO code</a> for the nearest airport. (You can look this up on Wikipedia. Some other location formats will also work, but this is the most reliable.) For example, "Willie, I live near KALB"
+
+To specify your location for **time**, say "Willie, I live in the TZ/name timezone", without quotes and substituting TZ/name with the <a href="https://en.wikipedia.org/wiki/List_of_tz_database_time_zones">TZ Database</a> code for your time zone. Short codes, like EST or CET will also work, but the TZDB code will automatically do daylight savings.
+
 ## Admin-only commands
 These commands are only available to people on Willie's admin list.
 
