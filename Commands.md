@@ -1,8 +1,10 @@
-<a href="#Basic_Commands">Basic Commands</a>
-<a href="#Advanced_Commands">Advanced Commands</a>
-<a href="#Settings_commands">Settings commands</a>
+**<a href="#basic_commands">Basic Commands</a>
 
-## Basic Commands
+<a href="#advanced_commands">Advanced Commands</a>
+
+<a href="#settings_commands">Settings commands</a>**
+
+## Basic Commands <a #settings_commands
 | Commands | Example | Purpose |
 | ------- | ------- | ------- |
 | .bing | .bing John Green | Show the first Bing result |
