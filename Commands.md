@@ -24,7 +24,6 @@
 | .shorten | .shorten http://embolalia.net<br>.shorten http://embolalia.net yourcode | Shortens with DFT.BA, using a custom code (if provided) |
 | .slap | .slap Tyrope | Attacks a user |
 | .suggest | .suggest vlog | Suggest possible searches starting with the given letters |
-| .topic | .topic Cats: Are they cute enough? | Changes the topic of a channel |
 | .tweet | .tweet message | Tweets the message from @IRCWillie |
 | .twitinfo | .twitinfo NerdfighterIRC | Shows twitter stats on the user |
 | .twit | .twit NerdfighterIRC | Shows the user's last Twitter message |
@@ -68,6 +67,14 @@ Willie can give you weather and time information based on the location you speci
 To specify your location for **weather**, say "Willie, I live near ICAO", without quotes and substituting ICAO with the <a href="https://en.wikipedia.org/wiki/International_Civil_Aviation_Organization_airport_code">ICAO code</a> for the nearest airport. (You can look this up on Wikipedia. Some other location formats will also work, but this is the most reliable.) For example, "Willie, I live near KALB"
 
 To specify your location for **time**, say "Willie, I'm in the TZ/name timezone", without quotes and substituting TZ/name with the <a href="https://en.wikipedia.org/wiki/List_of_tz_database_time_zones">TZ Database</a> code for your time zone. Short codes, like EST or CET will also work, but the TZDB code will automatically do daylight savings. For example, "Willie, I'm in the America/New_York timezone"
+
+You can set a "topic mask" for a channel with .tmask. A topic mask is a way to easily use the same format for your topic every time. To specify which parts you want to change, put %s. These will be replaced by the arguments you use in .topic. Arguments to .topic have to be separated by ~ and you must provide all of the arguments every time. Here is an example of setting and using a topic mask
+
+.tmask Welcome to #Minecraft! | Survival: %s | Creative: %s
+
+.topic ONLINE % OFFLINE
+
+~~Willie has changed the topic to Welcome to #Minecraft! | Survival: ONLINE | Creative: OFFLINE
 
 ## Admin-only commands
 These commands are only available to people on Willie's admin list.
