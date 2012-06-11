@@ -3,10 +3,6 @@
 ##Willie
 <i>See: <a href="https://github.com/embolalia/jenni/wiki/Commands">Commands</a></i>
 Willie is a general-purpose IRC bot based on SBP's <a href="https://github.com/sbp/phenny">phenny</a> and myano's <a href="https://github.com/myano/jenni">jenni</a>. It is written in Python, primarily version 2.7.
-##Hangman Executioner
-Executioner is a bot that allows you to play a game of Hangman in #Hangman. More information at <a href="http://hangman.tyrope.nl">hangman.tyrope.nl</a> It is written and maintained by Tyrope.
-##Mafia
-A (currently broken) game of mafia. More information at <a href="http://mafia.nerdfighteria.net">mafia.nerdfighteria.net</a> It is written and maintained by Tyrope.
 ##IdleRPG
 Play IdleRPG. See more information at <a href="http://idle.nerdfighteria.net/">idle.nerdfighteria.net</a>
 ##HelpBot
