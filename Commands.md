@@ -44,6 +44,8 @@
 | Willie, help <>? | Willie, help calc? | Shows help information for a command |
 | Willie, tell<br>Willie, ask | Willie, tell Embolalia I love his bot. | Tells the user the message the next time they're seen |
 | Willie, [] <>? | Willie, Parlez-vous français?<br>Willie, fr Parlez-vous français? | Attempts to translate the message, optionally using the specified language |
+
+For information about meeting related commands, see the [Meetbot wiki page](Using-the-meetbot-module).
 ## Advanced commands
 These commands do something a little more specific or complicated.
 
