@@ -65,13 +65,28 @@ Another feature of quotes is the option to output random quote. If you say ``Lem
 When you decided you want Lemon talking again, simply say ``Lemon: come back``
 
 ### Advanced Options: Literal, Undo and Delete
-**These are not documented yet**
+To get a list of factoids for a specific trigger, use ``Lemon: literal trigger`` replacing trigger with the trigger that you are interested in.
 
-Sorry about that.
+If you dislike one of the factoids, you can delete it using the delete command ``Lemon: delete #99`` (replace 99 with the factoid ID number).
+
+In case you mess up when creating a factoid, typing ``Lemon: undo last`` will delete the last factoid saved in the channel you are in.
+
+### Advanced Options: Special Factoids
+The following factoids has a unique importance in the bucket module.
+
+|factoid name (trigger)|explanation|
+|----------------------|-----------|
+|don't know|When bucket doesn't know something, and addressed, this factoid will be invoked. You can fill it with any error message you'd  want, including "Out of cheese error, redo from start" or "divide by cucumber error"|
+|pickup full|When someone gives bucket an item, but the inventory is full, this factoid will be invoked. $item will be replaced by the item given by the user, and it is recommended to also use $giveitem in this factoid, to clear some inventory space.|
+|duplicate item|When the users gives bucket an item it already has in the inventory, this factoid will be invoked. $item will be replaced by the item given by the user|
+|takes item|When a user gives bucket an item, and it is not one of the conditions above, this factoid will be invoked. $item will be replaced by the item given by the user|
+
 
 ## For Bot Owners:
 As it was intended as a drop-in replacement, the bucket module uses the same database format as the original bucket. As a result, we have DB fields we are not using, but that shouldn't worry you.
 
-Since right now we don't have support for creating the table scheme in our code, it is recommended to load sample.sql from [#xkcd's bucket bot](https://github.com/zigdon/xkcd-Bucket) to your database.
+Since our code is not built to handle cases in which your DB will be empty when running it, you need to run the configuration utility to populate the database with some basic factoids. These can be edited later.
+
+Running bucket with an empty database is not supported.
 
 *** More documentation will be available later ***
