@@ -81,7 +81,8 @@ The following factoids has a unique importance in the bucket module.
 |duplicate item|When the users gives bucket an item it already has in the inventory, this factoid will be invoked. $item will be replaced by the item given by the user|
 |takes item|When a user gives bucket an item, and it is not one of the conditions above, this factoid will be invoked. $item will be replaced by the item given by the user|
 
-
+### Advanced Options: Factoid Search
+In case you have many factoids with the same trigger, and you want to search in it, you can simply type ``Lemon: trigger ~= /search term/`` replacing trigger with the factoid trigger and search term with, you guessed it, your search term.
 ## For Bot Owners:
 As it was intended as a drop-in replacement, the bucket module uses the same database format as the original bucket. As a result, we have DB fields we are not using, but that shouldn't worry you.
 
