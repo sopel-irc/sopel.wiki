@@ -190,8 +190,8 @@ Here is a great example of a "rule" in action.
 
 ::
 
-    def interjection(Willie, input):
-            Willie.say(input.nick + '!')
+    def interjection(Willie, trigger):
+            Willie.say(trigger.nick + '!')
     interjection.rule = r'$nickname!'
     interjection.priority = 'high'
     interjection.thread = False
@@ -225,7 +225,7 @@ function execute every time someone joins a channel.
 
 ::
 
-    def message_join(Willie, input):
+    def message_join(Willie, trigger):
             ...
     message_join.event = 'JOIN'
     message_join.rule = r'.*'
@@ -296,7 +296,7 @@ brief description of what this function does.
 
 For example::
 
-    def addpoint(Willie, input):
+    def addpoint(Willie, trigger):
         """.addpoint nick - Adds 1 point to the score system
         for nick."""
         ...
@@ -309,7 +309,7 @@ an example you set, when someone messages Willie "help command."
 
 For example::
 
-    def join(Willie, input):
+    def join(Willie, trigger):
         ...
     join.example = '.join #example or .join #example key'
 
@@ -341,9 +341,9 @@ has access to that you wouldn't normally find in other Python programs.
 This section is expected to grow with time.
 
 **NOTE:** These only work inside a function that has the two variables,
-'willie', and 'input' passed to them. For example declare a function like::
+'willie', and 'trigger' passed to them. For example declare a function like::
 
-    def myfunction (Willie, input):
+    def myfunction (Willie, trigger):
 
 And inside that function you'll have access to all variables listed below.
 
@@ -364,19 +364,19 @@ Willie connects to upon launching.
     this makes Willie say a JOIN command to the IRC server to the
     join specified channel.
 
-**input.admin**
+**trigger.admin**
     is a variable that is a boolean of whether or not the current nick
     is in the admin list.
 
-**input.group()**
+**trigger.group()**
     This provides the text of the entire line that was caught by either
     a command or rule for the function.
 
-**input.nick**
+**trigger.nick**
     contains the nick of the person that sent a message that triggered
     the function.
 
-**input.sender**
+**trigger.sender**
     contains a string of what channel a message was sent from
     this includes the # at the beginning of the channel name.
 
