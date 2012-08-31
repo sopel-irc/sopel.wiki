@@ -1,0 +1,13 @@
+Willie's command line arguments are as follows:
+
+
+* -h, --help
+ * Show the help message and exit
+* -c filename, --config filename
+ * Use the given config file. Path is relative to ~/.willie unless otherwise specified. If not given, default.py is assumed.
+* -d, --fork
+ * Run Willie in the background. Output will still be shown unless --quiet is used.
+* -q, --quit
+ * Tell a running Willie to quit gracefully. (That is, send a QUIT message to the server before exiting.) This only affects the Willie instance with the same config file. i.e, the same --config will need to be specified here if it was specified when you started Willie.
+* -k, --kill
+ * Kill a running Willie without sending QUIT to the server. Like --quit, the same --config must be specified here as when it was started, if any.
