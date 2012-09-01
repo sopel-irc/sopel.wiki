@@ -10,4 +10,4 @@ Willie's command line arguments are as follows:
 * -q, --quit
  * Tell a running Willie to quit gracefully. (That is, send a QUIT message to the server before exiting.) This only affects the Willie instance with the same config file. i.e, the same --config will need to be specified here if it was specified when you started Willie.
 * -k, --kill
- * Kill a running Willie without sending QUIT to the server. Like --quit, the same --config must be specified here as when it was started, if any.
+ * Kill a running Willie in an un-clean fashion (ie, send SIGKILL to the process, no quit message will be send to the server). Like --quit, the same --config must be specified here as when it was started, if any. Should only be used if Willie does not respond to --quit
