@@ -3,8 +3,10 @@ Willie's command line arguments are as follows:
 
 * -h, --help
  * Show the help message and exit
+* -l, --list
+ * List all available config files
 * -c filename, --config filename
- * Use the given config file. Path is relative to ~/.willie unless otherwise specified. If not given, default.py is assumed.
+ * Use the given config file. Path is relative to ``~/.willie``, ``~/.jenni`` or ``~/.phenny`` by this order of priortiy, unless otherwise specified. If not given, default.py is assumed.
 * -d, --fork
  * Run Willie in the background. Output will still be shown unless --quiet is used.
 * -q, --quit
