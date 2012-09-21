@@ -1,4 +1,4 @@
-Bucket is a simple module that was built to allow jenni to imitate the behavior and features of [#xkcd's bucket bot](https://github.com/zigdon/xkcd-Bucket). It was built with intention to be easier to extend and modify, and also add some features we were missing on #xkcd's bucket.
+Bucket is a simple module that was built to allow Willie to imitate the behavior and features of [#xkcd's bucket bot](https://github.com/zigdon/xkcd-Bucket). It was built with intention to be easier to extend and modify, and also add some features we were missing on #xkcd's bucket.
 
 While basic things like quotes, factoids and inventory are working, we still haven't (and probably won't) implement some other bucket features. This document contains explanations for users who wants to use the bucket module, and for developers who might want to extend it. We will, of course, try to keep it up to date.
 ## For End Users:
