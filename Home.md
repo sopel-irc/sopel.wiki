@@ -2,6 +2,7 @@ Willie is an easy-to-use IRC bot, written in Python. It's designed to be easy to
 
 - [Arguments, and how to run Willie in the background](wiki/Command-Line-Arguments)
 - [Core configuration settings](wiki/Core-configuration-settings)
+- [Module configuration settings](wiki/Module_Configuration)
 - <a href="http://willie.dftba.net">Project website</a>
 - <a href="wiki/System-Requirements">System requirements</a>
 - <a href="wiki/Commands">General commands</a>
