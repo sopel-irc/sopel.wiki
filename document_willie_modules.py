@@ -12,6 +12,7 @@ http://willie.dfbta.net
 import os
 from textwrap import dedent as trim
 import imp
+import sys
 
 def main():
     filenames = []
@@ -62,8 +63,9 @@ def document_module(module_file, f):
             commands = []
             if hasattr(module, 'configure'):
                 f.write('\n%s\n%s\n'%(module.__name__, '-'*len(module.__name__)))
-                process_configure(f, module)
-            
+                if not module.configure.__doc__:
+                    module.configure.__doc__ = 'This module has configuration options that are not documented. Go bludgeon the author.'
+                f.write(trim(module.configure.__doc__))
             for obj in dir(module):
                 func = getattr(module, obj)
                 if (hasattr(func, 'commands')):
@@ -78,12 +80,6 @@ def document_module(module_file, f):
             #print ("Error while documenting %s: %s\nThis module will not be documented" % (module_file, e))
             
             return commands
-
-def process_configure(f, module):
-    if not module.configure.__doc__: return
-    
-    f.write('\n.. py:attribute:: Configuration Variables\n')
-    
 
 def process_command(f, func):
     name = func[0]
@@ -100,8 +96,30 @@ def process_command(f, func):
     line = "| %s | %s | %s | %s |\n" % (commands, purpose, example, module)
     f.write(line)
 
-def tabulate(string, indent_by=1):
-    return string.replace('\n', '\n'+('\t'*indent_by))
+def trim(docstring):
+    if not docstring:
+        return ''
+    # Convert tabs to spaces (following the normal Python rules)
+    # and split into a list of lines:
+    lines = docstring.expandtabs().splitlines()
+    # Determine minimum indentation (first line doesn't count):
+    indent = sys.maxint
+    for line in lines[1:]:
+        stripped = line.lstrip()
+        if stripped:
+            indent = min(indent, len(line) - len(stripped))
+    # Remove indentation (first line is special):
+    trimmed = [lines[0].strip()]
+    if indent < sys.maxint:
+        for line in lines[1:]:
+            trimmed.append(line[indent:].rstrip())
+    # Strip off trailing and leading blank lines:
+    while trimmed and not trimmed[-1]:
+        trimmed.pop()
+    while trimmed and not trimmed[0]:
+        trimmed.pop(0)
+    # Return a single string:
+    return '\n'.join(trimmed)
 
 if __name__ == '__main__':
     main()
