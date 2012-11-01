@@ -17,7 +17,7 @@ import sys
 def main():
     filenames = []
     this_dir = os.path.dirname(os.path.abspath(__file__))
-    config_vals_file = os.path.join(this_dir, 'Module_Configuration.md')
+    config_vals_file = os.path.join(this_dir, 'Module-Configuration.md')
     commands_file = os.path.join(this_dir, 'Commands.md')
     root_dir = os.path.dirname(this_dir)
     os.sys.path.insert(0,root_dir)
