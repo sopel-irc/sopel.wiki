@@ -16,8 +16,7 @@ bucket
 This module has configuration options that are not documented. Go bludgeon the author.
 github
 ------
-``[GitHub]``
-| name | example | purpose |
+| [github] | example | purpose |
     | Oauth_token | 5868e7af57496cc3ae255868e7af57496cc3ae25 | The OAuthentication token to connect to your github repo |
 | repo | embolalia/willie | The GitHub repo you're working from. |
 meetbot
@@ -25,8 +24,7 @@ meetbot
 This module has configuration options that are not documented. Go bludgeon the author.
 radio
 -----
-``[GitHub]``
-| name | example | purpose |
+| [radio] | example | purpose |
     | URL | http://127.0.0.1:8000/ | URL to the ShoutCAST administration page |
 | sID | 1 | Stream ID (only required for multi-stream servers.) |
 twit
