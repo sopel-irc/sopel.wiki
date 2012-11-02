@@ -3,11 +3,11 @@ Willie is an easy-to-use IRC bot, written in Python. It's designed to be easy to
 - [Arguments, and how to run Willie in the background](wiki/Command-Line-Arguments)
 - [Core configuration settings](wiki/Core-configuration-settings)
 - [Module configuration settings](wiki/Module-Configuration)
-- <a href="http://willie.dftba.net">Project website</a>
-- <a href="wiki/System-Requirements">System requirements</a>
-- <a href="wiki/Commands">General commands</a>
-- <a href="wiki/Using-the-meetbot-module">Meetbot commands</a>
-- <a href="wiki/The-Bucket-Module:-User-and-Bot-Owner-Documentation">Bucket commands</a>
-- <a href="wiki/How-To-Create-a-Willie-Module">Module creation tutorial</a>
-- <a href="http://willie.dftba.net/docs">Full API documentation</a>
-- [Contributors: How to update the module docs](Updating-module-documentation-pages)
+- [Project website](http://willie.dftba.net)
+- [System requirements](wiki/System-Requirements)
+- [General commands](wiki/Commands)
+- [Meetbot commands](wiki/Using-the-meetbot-module)
+- [Bucket commands](wiki/The-Bucket-Module:-User-and-Bot-Owner-Documentation)
+- [Module creation tutorial](wiki/How-To-Create-a-Willie-Module)
+- [Full API documentation](http://willie.dftba.net/docs)
+- [Contributors: How to update the module docs](wiki/Updating-module-documentation-pages)
