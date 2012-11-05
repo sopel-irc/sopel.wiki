@@ -3,42 +3,41 @@
 | .ban | <br>    This give admins the ability to ban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
 | .beats | Shows the internet time in Swatch beats. |  | clock |
 | .bing | Queries Bing for the specified input. | .bing swhack | search |
-| .blocks | *No documentation found.* |  | coretasks |
+| .blocks | <br>    Manage Willie's blocking features.<br>    https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people<br>     |  | coretasks |
 | .bytes | Show the input as pretty printed bytes. | .bytes ㋡ | codepoints |
 | .c<br>.calc | Google calculator. | .c 5 + 3 | calc |
 | .chairs | *No documentation found.* | .chairs Tyrope Jason elad | meetbot |
-| .commands<br>.help | *No documentation found.* |  | info |
+| .commands<br>.help | Return a list of Willie's commands |  | info |
 | .cutwire | <br>    Tells willie to cut a wire when you've been bombed.<br>     |  | bomb |
 | .roll<br>.dice<br>.d | .dice <formula> - Rolls dice using the XdY format, also does basic math. |  | dice |
-| .dict | *No documentation found.* |  | dict |
 | .duck<br>.ddg | Queries Duck Duck Go for the specified input. |  | search |
 | .endmeeting | *No documentation found.* | .endmeeting | meetbot |
-| .twitinfo | *No documentation found.* | .twitinfo aplsuk | twit |
-| .tweet | *No documentation found.* | .tweet Hello World! | twit |
+| .twitinfo | Show information about the given Twitter account | .twitinfo aplsuk | twit |
+| .tweet | Tweet with Willie's account. Admin-only. | .tweet Hello World! | twit |
 | .findissue<br>.findbug | Search for a GitHub issue by keyword or ID. usage: .findissue search keywords/ID (optional) You can specify the first keyword as "CLOSED" to search closed issues. |  | github |
 | .g<br>.google | Queries Google for the specified input. | .g swhack | search |
 | .gc | Returns the number of Google results for the specified input. | .gc extrapolate | search |
 | .gcs<br>.comp | Compare the number of Google search results | .gcs foo bar | search |
 | .countdown |  .countdown <year> <month> <day> - displays a countdown to a given date.  |  | countdown |
-| .q | *No documentation found.* | .q | quote |
-| .tld | *No documentation found.* |  | tld |
-| .twit | *No documentation found.* | .twit aplusk | twit |
-| .movie<br>.imdb | <br>    Returns some information about a movie, like Title, Year, Rating, Genre and IMDB Link.<br>     | .movie Movie Title | movie |
+| .q | Show a random quote. | .q | quote |
+| .tld | Show information about the given Top Level Domain. |  | tld |
+| .twit | Show the last tweet by the given user | .twit aplusk | twit |
 | .iplookup<br>.ip | IP Lookup tool | .iplookup 8.8.8.8 | ip |
-| .isop | *No documentation found.* |  | adminchannel |
+| .isop | Show if you are an operator in the current channel |  | adminchannel |
 | .makeissue<br>.makebug | Create a GitHub issue, also known as a bug report. Syntax: .makeissue Title of the bug report |  | github |
 | .isup | isup.me website status checker |  | isup |
 | .kick | <br>    Kick a user from the channel.<br>     |  | adminchannel |
 | .kickban<br>.kb | <br>   This gives admins the ability to kickban a user.<br>   The bot must be a Channel Operator for this command to work<br>   .kickban [#chan] user1 user!*@* get out of here<br>    |  | adminchannel |
-| .listops | *No documentation found.* |  | coretasks |
+| .listops | <br>    List channel operators in the given channel, or current channel if none is<br>    given.<br>     |  | coretasks |
 | .rss |  .rss operation channel site_name url -- operation can be either 'add', 'del', or 'list' no further operators needed if 'list' used  |  | rss |
-| .mangle | *No documentation found.* |  | translate |
+| .mangle | Repeatedly translate the input until it makes no sense. |  | translate |
 | .action | *No documentation found.* | .action elad will develop a meetbot | meetbot |
 | .agreed | *No documentation found.* | .agreed bowties are not cool | meetbot |
 | .info | *No documentation found.* | .info all board members present | meetbot |
 | .link | *No documentation found.* | .link http://example.com | meetbot |
 | .subject | *No documentation found.* | .subject roll call | meetbot |
 | .mangle2 |  Research version of mangle  |  | translate |
+| .movie<br>.imdb | <br>    Returns some information about a movie, like Title, Year, Rating, Genre and IMDB Link.<br>     | .movie Movie Title | movie |
 | .npl | Shows the time from NPL's SNTP server. |  | clock |
 | .nws |  Look up weather watches, warnings, and advisories.  |  | nws |
 | .o<br>.urban | Call a webservice. | .o servicename arg1 arg2 arg3 | oblique |
@@ -48,18 +47,20 @@
 | .quit | Quit from the server. This is an owner-only command. |  | admin |
 | .radio |  Radio functions, valid parameters: on, off, song, now, next, soon, stats.  |  | radio |
 | .rand | .rand <arg1> <arg2> - Generates a random integer between <arg1> and <arg2>. |  | rand |
-| .redditor | *No documentation found.* |  | reddit-info |
+| .redditor | Show information about the given Redditor |  | reddit-info |
 | .newoplist |  If you need to use this, then it means you found a bug  |  | coretasks |
-| .in | *No documentation found.* |  | remind |
-| .roulette | *No documentation found.* |  | roulette |
-| .roulette-stop | *No documentation found.* |  | roulette |
+| .in | Gives you a reminder in the given amount of time. | .in 3h45m Go to class | remind |
+| .roulette | Play a game of Russian Roulette |  | roulette |
+| .roulette-stop | Reset a game of Russian Roulette |  | roulette |
 | .search | Searches Google, Bing, and Duck Duck Go. | .search nerdfighter | search |
-| .tmask | *No documentation found.* |  | adminchannel |
-| .showmask | *No documentation found.* |  | adminchannel |
-| .title | *No documentation found.* |  | url |
+| .seen | Reports when and where the user was last seen. |  | seen |
+| .tmask | <br>    Set the mask to use for .topic in the current channel. %s is used to allow<br>    substituting in chunks of text.<br>     |  | adminchannel |
+| .showmask | Show the topic mask for the current channel. |  | adminchannel |
+| .title | Show the title of a URL |  | url |
 | .slap<br>.slaps | .slap <target> - Slaps <target> |  | slap |
 | .snippet | *No documentation found.* |  | oblique |
-| .spellcheck<br>.spell | *No documentation found.* | .spellcheck stuff | spellcheck |
+| .spellcheck<br>.spell | <br>    Says whether the given word is spelled correctly, and gives suggestions if<br>    it's not.<br>     | .spellcheck stuff | spellcheck |
+| .bomb | <br>    Put a bomb in the specified user's pants. They will be kicked if they<br>    don't guess the right wire fast enough.<br>     |  | bomb |
 | .startmeeting | *No documentation found.* | .startmeeting title or .startmeeting | meetbot |
 | .startrss |  Begin reading RSS feeds  |  | rss |
 | .stats | Show information on command usage patterns. |  | info |
@@ -69,18 +70,16 @@
 | .tock | Shows the time from the USNO's atomic clock. |  | clock |
 | .topic | <br>    This gives ops the ability to change the topic.<br>     |  | adminchannel |
 | .tr | Translates a phrase, with an optional language hint. |  | translate |
-| .twatinfo | *No documentation found.* |  | twit |
 | .u | Look up unicode information. | .u 203D | codepoints |
 | .unban | <br>    This give admins the ability to unban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
 | .unquiet | <br>   This gives admins the ability to unquiet a user.<br>   The bot must be a Channel Operator for this command to work<br>    |  | adminchannel |
-| .channeltz | *No documentation found.* |  | clock |
-| .setlocation<br>.seticao | *No documentation found.* |  | weather |
-| .settz | *No documentation found.* |  | clock |
-| .version | *No documentation found.* |  | version |
-| .w | *No documentation found.* | .w bailiwick | wiktionary |
+| .channeltz | <br>    Set the preferred time zone for the channel.<br>     |  | clock |
+| .setlocation<br>.seticao | Set your default weather location. |  | weather |
+| .settz | <br>    Set your preferred time zone. Most timezones will work, but it's best to use<br>    one from http://dft.ba/-tz<br>     |  | clock |
+| .version | Display the current revision of Willie being run. |  | version |
+| .w | Look up a word on Wiktionary. | .w bailiwick | wiktionary |
 | .wa | Wolfram Alpha calculator | .wa circumference of the sun * pi | calc |
-| .wik<br>.wiki | *No documentation found.* |  | wikipedia |
-| .xkcd | *No documentation found.* |  | xkcd |
-| .yi | Shows whether it is currently yi or not. |  | clock |
+| .wik<br>.wiki | Look up something on Wikipedia |  | wikipedia |
+| .xkcd | <br>    .xkcd - Finds an xkcd comic strip. Takes one of 3 inputs:<br>    If no input is provided it will return a random comic<br>    If numeric input is provided it will return that comic<br>    If non-numeric input is provided it will return the first google result for those keywords on the xkcd.com site<br>     |  | xkcd |
 | .ytlast<br>.ytnew<br>.ytlatest | *No documentation found.* | .ytlast vlogbrothers | youtube |
-| .yt<br>.youtube | YouTube search module | .yt how to be a nerdfighter FAQ | youtube |
+| .yt<br>.youtube | Search YouTube | .yt how to be a nerdfighter FAQ | youtube |
