@@ -6,7 +6,7 @@ Willie's command line arguments are as follows:
 * -l, --list
  * List all available config files
 * -c filename, --config filename
- * Use the given config file. Path is relative to ``~/.willie``, ``~/.jenni`` or ``~/.phenny`` by this order of priortiy, unless otherwise specified. If not given, default.py is assumed.
+ * Use the given config file. Path is relative to ``~/.willie``, ``~/.jenni`` or ``~/.phenny`` by this order of priortiy, unless otherwise specified. If not given, default.cfg is assumed.
 * -m, --migrate
  * Migrate the current Willie configuration file from the old .py format to the new ConfigParser based .cfg format
 * -d, --fork
