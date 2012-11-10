@@ -6,12 +6,13 @@
 | .blocks | <br>    Manage Willie's blocking features.<br>    https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people<br>     |  | coretasks |
 | .bytes | Show the input as pretty printed bytes. | .bytes ㋡ | codepoints |
 | .c<br>.calc | Google calculator. | .c 5 + 3 | calc |
-| .chairs | *No documentation found.* | .chairs Tyrope Jason elad | meetbot |
+| .chairs | <br>    Set the meeting chairs.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .chairs Tyrope Jason elad | meetbot |
 | .commands<br>.help | Return a list of Willie's commands |  | info |
 | .cutwire | <br>    Tells willie to cut a wire when you've been bombed.<br>     |  | bomb |
-| .roll<br>.dice<br>.d | .dice <formula> - Rolls dice using the XdY format, also does basic math. |  | dice |
+| .roll<br>.dice<br>.d | .dice <formula> - Rolls dice using the XdY format, also does basic math and drop lowest (XdYvZ). |  | dice |
 | .duck<br>.ddg | Queries Duck Duck Go for the specified input. |  | search |
-| .endmeeting | *No documentation found.* | .endmeeting | meetbot |
+| .endmeeting | <br>    End a meeting.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .endmeeting | meetbot |
+| .ety | Look up the etymology of a word | .ety word | etymology |
 | .twitinfo | Show information about the given Twitter account | .twitinfo aplsuk | twit |
 | .tweet | Tweet with Willie's account. Admin-only. | .tweet Hello World! | twit |
 | .findissue<br>.findbug | Search for a GitHub issue by keyword or ID. usage: .findissue search keywords/ID (optional) You can specify the first keyword as "CLOSED" to search closed issues. |  | github |
@@ -31,11 +32,11 @@
 | .listops | <br>    List channel operators in the given channel, or current channel if none is<br>    given.<br>     |  | coretasks |
 | .rss |  .rss operation channel site_name url -- operation can be either 'add', 'del', or 'list' no further operators needed if 'list' used  |  | rss |
 | .mangle | Repeatedly translate the input until it makes no sense. |  | translate |
-| .action | *No documentation found.* | .action elad will develop a meetbot | meetbot |
-| .agreed | *No documentation found.* | .agreed bowties are not cool | meetbot |
-| .info | *No documentation found.* | .info all board members present | meetbot |
-| .link | *No documentation found.* | .link http://example.com | meetbot |
-| .subject | *No documentation found.* | .subject roll call | meetbot |
+| .action | <br>    Log an action in the meeting log<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .action elad will develop a meetbot | meetbot |
+| .agreed | <br>    Log an agreement in the meeting log.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .agreed bowties are not cool | meetbot |
+| .info | <br>    Log an informational item in the meeting log<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .info all board members present | meetbot |
+| .link | <br>    Log a link in the meeing log.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .link http://example.com | meetbot |
+| .subject | <br>    Change the meeting subject.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .subject roll call | meetbot |
 | .mangle2 |  Research version of mangle  |  | translate |
 | .movie<br>.imdb | <br>    Returns some information about a movie, like Title, Year, Rating, Genre and IMDB Link.<br>     | .movie Movie Title | movie |
 | .npl | Shows the time from NPL's SNTP server. |  | clock |
@@ -61,12 +62,11 @@
 | .snippet | *No documentation found.* |  | oblique |
 | .spellcheck<br>.spell | <br>    Says whether the given word is spelled correctly, and gives suggestions if<br>    it's not.<br>     | .spellcheck stuff | spellcheck |
 | .bomb | <br>    Put a bomb in the specified user's pants. They will be kicked if they<br>    don't guess the right wire fast enough.<br>     |  | bomb |
-| .startmeeting | *No documentation found.* | .startmeeting title or .startmeeting | meetbot |
+| .startmeeting | <br>    Start a meeting.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .startmeeting title or .startmeeting | meetbot |
 | .startrss |  Begin reading RSS feeds  |  | rss |
 | .stats | Show information on command usage patterns. |  | info |
 | .suggest | Suggest terms starting with given input |  | search |
 | .t<br>.time | Returns the current time. | .t UTC | clock |
-| .test | *No documentation found.* |  | test |
 | .tock | Shows the time from the USNO's atomic clock. |  | clock |
 | .topic | <br>    This gives ops the ability to change the topic.<br>     |  | adminchannel |
 | .tr | Translates a phrase, with an optional language hint. |  | translate |

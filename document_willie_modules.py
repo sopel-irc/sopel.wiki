@@ -13,6 +13,10 @@ import os
 from textwrap import dedent as trim
 import imp
 import sys
+try:
+    import willie
+except:
+    print "Willie isn't installed globally. You're going to have problems."
 
 def main():
     filenames = []

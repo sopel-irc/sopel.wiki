@@ -36,7 +36,21 @@ These values are all found by signing up your bot at
 | access_token_secret | asdfl7698596KIKJVGvJDcfcvcsfdy85hfddlku67 | OAuth access token secret |
 bucket
 ------
-This module has configuration options that are not documented. Go bludgeon the author.
+It is highly recommended that you run the configuration utility on this
+module, as it will handle creating an initializing your database. More
+information on this module at https://github.com/embolalia/willie/wiki/The-Bucket-Module:-User-and-Bot-Owner-Documentation
+
+| [bucket] | example | purpose |
+| -------- | ------- | ------- |
+| db_host | example.com | The address of the MySQL server |
+| db_user | bucket | The username to log into the MySQL database |
+| db_pass | hunter2 | The password for the MySQL database |
+| db_name | bucket | The name of the database you will use |
+| literal_path | /home/willie/www/bucket | The path in which to store output of the literal command |
+| literal_baseurl | http://example.net/~willie/bucket | The base URL for literal output |
 meetbot
 -------
-This module has configuration options that are not documented. Go bludgeon the author.
+| [meetbot] | example | purpose |
+| --------- | ------- | ------- |
+| meeting_log_path | /home/willie/www/meetings | Path to meeting logs storage directory (should be an absolute path, accessible on a webserver) |
+| meeting_log_baseurl | http://example.com/~willie/meetings | Base URL for the meeting logs directory |
