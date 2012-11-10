@@ -19,7 +19,7 @@ def main():
     this_dir = os.path.dirname(os.path.abspath(__file__))
     config_vals_file = os.path.join(this_dir, 'Module-Configuration.md')
     commands_file = os.path.join(this_dir, 'Commands.md')
-    root_dir = os.path.dirname(this_dir)
+    root_dir = os.path.join(os.path.dirname(this_dir), 'willie')
     os.sys.path.insert(0,root_dir)
     modules_dir = os.path.join(root_dir, 'modules')
     for fn in os.listdir(modules_dir):
