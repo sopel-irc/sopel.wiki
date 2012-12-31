@@ -16,21 +16,22 @@ import sys
 try:
     import willie
 except:
-    print "Willie isn't installed globally. You're going to have problems."
+    print "Willie isn't installed globally. You may have problems."
 
 def main():
     filenames = []
     this_dir = os.path.dirname(os.path.abspath(__file__))
     config_vals_file = os.path.join(this_dir, 'Module-Configuration.md')
     commands_file = os.path.join(this_dir, 'Commands.md')
-    root_dir = os.path.join(os.path.dirname(this_dir), 'willie')
+    root_dir = os.path.join(os.path.dirname(os.path.dirname(this_dir)), 'willie')
+    print root_dir
     os.sys.path.insert(0,root_dir)
-    modules_dir = os.path.join(root_dir, 'modules')
+    modules_dir = os.path.join(root_dir, 'willie', 'modules')
     for fn in os.listdir(modules_dir):
         if fn.endswith('.py') and not fn.startswith('_'):
             filenames.append(os.path.join(modules_dir, fn))
 
-    filenames.append(os.path.join(root_dir, 'coretasks.py'))
+    filenames.append(os.path.join(root_dir, 'willie', 'coretasks.py'))
     
     commands = []
     

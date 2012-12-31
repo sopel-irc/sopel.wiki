@@ -7,7 +7,7 @@
 | .bytes | Show the input as pretty printed bytes. | .bytes ㋡ | codepoints |
 | .c<br>.calc | Google calculator. | .c 5 + 3 | calc |
 | .chairs | <br>    Set the meeting chairs.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .chairs Tyrope Jason elad | meetbot |
-| .commands<br>.help | Return a list of Willie's commands |  | info |
+| .commands | Return a list of Willie's commands |  | info |
 | .cutwire | <br>    Tells willie to cut a wire when you've been bombed.<br>     |  | bomb |
 | .roll<br>.dice<br>.d | .dice <formula> - Rolls dice using the XdY format, also does basic math and drop lowest (XdYvZ). |  | dice |
 | .duck<br>.ddg | Queries Duck Duck Go for the specified input. |  | search |
@@ -74,12 +74,13 @@
 | .unban | <br>    This give admins the ability to unban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
 | .unquiet | <br>   This gives admins the ability to unquiet a user.<br>   The bot must be a Channel Operator for this command to work<br>    |  | adminchannel |
 | .channeltz | <br>    Set the preferred time zone for the channel.<br>     |  | clock |
-| .setlocation<br>.seticao | Set your default weather location. |  | weather |
 | .settz | <br>    Set your preferred time zone. Most timezones will work, but it's best to use<br>    one from http://dft.ba/-tz<br>     |  | clock |
+| .setlocation<br>.setwoeid | Set your default weather location. |  | weather |
 | .version | Display the current revision of Willie being run. |  | version |
 | .w | Look up a word on Wiktionary. | .w bailiwick | wiktionary |
 | .wa | Wolfram Alpha calculator | .wa circumference of the sun * pi | calc |
-| .wik<br>.wiki | Look up something on Wikipedia |  | wikipedia |
+| .weather | .weather location - Show the weather at the given location. |  | weather |
+| .wiki<br>.wik | Look up something on Wikipedia |  | wikipedia |
 | .xkcd | <br>    .xkcd - Finds an xkcd comic strip. Takes one of 3 inputs:<br>    If no input is provided it will return a random comic<br>    If numeric input is provided it will return that comic<br>    If non-numeric input is provided it will return the first google result for those keywords on the xkcd.com site<br>     |  | xkcd |
 | .ytlast<br>.ytnew<br>.ytlatest | *No documentation found.* | .ytlast vlogbrothers | youtube |
 | .yt<br>.youtube | Search YouTube | .yt how to be a nerdfighter FAQ | youtube |
