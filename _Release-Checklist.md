@@ -1,0 +1,1 @@
+This is a checklist of things we need to do when a new version is released, for internal reference:
