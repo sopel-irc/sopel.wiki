@@ -387,7 +387,7 @@ Willie connects to upon launching.
 7. Further Reading
 ------------------
 
-Willie has a well-documented API, which can be found `here <willie.dftba.net/doc>`_.
+Willie has a well-documented API, which can be found `here <http://willie.dftba.net/doc>`_.
 It has more detail on all the features and functions for Willie modules, and is
 kept more up-to-date than this guide.
 
