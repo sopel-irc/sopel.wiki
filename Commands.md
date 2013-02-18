@@ -16,11 +16,11 @@
 | .twitinfo | Show information about the given Twitter account | .twitinfo aplsuk | twit |
 | .tweet | Tweet with Willie's account. Admin-only. | .tweet Hello World! | twit |
 | .findissue<br>.findbug | Search for a GitHub issue by keyword or ID. usage: .findissue search keywords/ID (optional) You can specify the first keyword as "CLOSED" to search closed issues. |  | github |
+| .fucking_weather<br>.fw | *No documentation found.* |  | fuckingweather |
 | .g<br>.google | Queries Google for the specified input. | .g swhack | search |
 | .gc | Returns the number of Google results for the specified input. | .gc extrapolate | search |
 | .gcs<br>.comp | Compare the number of Google search results | .gcs foo bar | search |
 | .countdown |  .countdown <year> <month> <day> - displays a countdown to a given date.  |  | countdown |
-| .q | Show a random quote. | .q | quote |
 | .tld | Show information about the given Top Level Domain. |  | tld |
 | .twit | Show the last tweet by the given user | .twit aplusk | twit |
 | .iplookup<br>.ip | IP Lookup tool | .iplookup 8.8.8.8 | ip |
@@ -43,7 +43,7 @@
 | .nws |  Look up weather watches, warnings, and advisories.  |  | nws |
 | .o<br>.urban | Call a webservice. | .o servicename arg1 arg2 arg3 | oblique |
 | .part | Part the specified channel. This is an admin-only command. | .part #example | admin |
-| .py | Evaluate a Python expression. Admin-only. | .py len([1,2,3]) | calc |
+| .py | Evaluate a Python expression. | .py len([1,2,3]) | calc |
 | .quiet | <br>    This gives admins the ability to quiet a user.<br>    The bot must be a Channel Operator for this command to work<br>     |  | adminchannel |
 | .quit | Quit from the server. This is an owner-only command. |  | admin |
 | .radio |  Radio functions, valid parameters: on, off, song, now, next, soon, stats.  |  | radio |
@@ -64,7 +64,6 @@
 | .bomb | <br>    Put a bomb in the specified user's pants. They will be kicked if they<br>    don't guess the right wire fast enough.<br>     |  | bomb |
 | .startmeeting | <br>    Start a meeting.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .startmeeting title or .startmeeting | meetbot |
 | .startrss |  Begin reading RSS feeds  |  | rss |
-| .stats | Show information on command usage patterns. |  | info |
 | .suggest | Suggest terms starting with given input |  | search |
 | .t<br>.time | Returns the current time. | .t UTC | clock |
 | .tock | Shows the time from the USNO's atomic clock. |  | clock |
@@ -75,12 +74,12 @@
 | .unquiet | <br>   This gives admins the ability to unquiet a user.<br>   The bot must be a Channel Operator for this command to work<br>    |  | adminchannel |
 | .channeltz | <br>    Set the preferred time zone for the channel.<br>     |  | clock |
 | .settz | <br>    Set your preferred time zone. Most timezones will work, but it's best to use<br>    one from http://dft.ba/-tz<br>     |  | clock |
-| .setlocation<br>.setwoeid | Set your default weather location. |  | weather |
-| .version | Display the current revision of Willie being run. |  | version |
-| .w | Look up a word on Wiktionary. | .w bailiwick | wiktionary |
+| .setlocation<br>.setwoeid | Set your default weather location. | .setlocation Columbus, OH | weather |
+| .version | Display the latest commit version, if Willie is running in a git repo. |  | version |
 | .wa | Wolfram Alpha calculator | .wa circumference of the sun * pi | calc |
-| .weather | .weather location - Show the weather at the given location. |  | weather |
-| .wiki<br>.wik | Look up something on Wikipedia |  | wikipedia |
+| .weather | .weather location - Show the weather at the given location. | .weather London | weather |
+| .wiki<br>.wik<br>.w | Look up something on Wikipedia |  | wikipedia |
+| .wt<br>.define<br>.dict | Look up a word on Wiktionary. | .wt bailiwick | wiktionary |
 | .xkcd | <br>    .xkcd - Finds an xkcd comic strip. Takes one of 3 inputs:<br>    If no input is provided it will return a random comic<br>    If numeric input is provided it will return that comic<br>    If non-numeric input is provided it will return the first google result for those keywords on the xkcd.com site<br>     |  | xkcd |
 | .ytlast<br>.ytnew<br>.ytlatest | *No documentation found.* | .ytlast vlogbrothers | youtube |
 | .yt<br>.youtube | Search YouTube | .yt how to be a nerdfighter FAQ | youtube |

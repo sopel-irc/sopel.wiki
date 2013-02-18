@@ -48,6 +48,11 @@ radio
 | ------- | ------- | ------- |
 | URL | http://127.0.0.1:8000/ | URL to the ShoutCAST administration page |
 | sID | 1 | Stream ID (only required for multi-stream servers.) |
+bugzilla
+--------
+| [bugzilla] | example | purpose |
+| ---- | ------- | ------- |
+| domains | bugzilla.redhat.com,bugzilla.mozilla.org | A list of Bugzilla issue tracker domains |
 twit
 ----
 These values are all found by signing up your bot at
