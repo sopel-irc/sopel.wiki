@@ -1,15 +1,13 @@
 | Commands | Purpose | Example | Module |
 | -------- | ------- | ------- | ------ |
 | .ban | <br>    This give admins the ability to ban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
-| .beats | Shows the internet time in Swatch beats. |  | clock |
 | .bing | Queries Bing for the specified input. | .bing swhack | search |
 | .blocks | <br>    Manage Willie's blocking features.<br>    https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people<br>     |  | coretasks |
 | .bytes | Show the input as pretty printed bytes. | .bytes ㋡ | codepoints |
 | .c<br>.calc | Google calculator. | .c 5 + 3 | calc |
 | .chairs | <br>    Set the meeting chairs.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .chairs Tyrope Jason elad | meetbot |
 | .commands | Return a list of Willie's commands |  | info |
-| .cutwire | <br>    Tells willie to cut a wire when you've been bombed.<br>     |  | bomb |
-| .roll<br>.dice<br>.d | .dice <formula> - Rolls dice using the XdY format, also does basic math and drop lowest (XdYvZ). |  | dice |
+| .roll<br>.dice<br>.d | <br>    .dice <formula> - Rolls dice using the XdY format, also does basic math and<br>    drop lowest (XdYvZ).<br>     |  | dice |
 | .duck<br>.ddg | Queries Duck Duck Go for the specified input. |  | search |
 | .endmeeting | <br>    End a meeting.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .endmeeting | meetbot |
 | .ety | Look up the etymology of a word | .ety word | etymology |
@@ -20,7 +18,7 @@
 | .g<br>.google | Queries Google for the specified input. | .g swhack | search |
 | .gc | Returns the number of Google results for the specified input. | .gc extrapolate | search |
 | .gcs<br>.comp | Compare the number of Google search results | .gcs foo bar | search |
-| .countdown |  .countdown <year> <month> <day> - displays a countdown to a given date.  |  | countdown |
+| .countdown | <br>    .countdown <year> <month> <day> - displays a countdown to a given date.<br>     |  | countdown |
 | .tld | Show information about the given Top Level Domain. |  | tld |
 | .twit | Show the last tweet by the given user | .twit aplusk | twit |
 | .iplookup<br>.ip | IP Lookup tool | .iplookup 8.8.8.8 | ip |
@@ -39,7 +37,6 @@
 | .subject | <br>    Change the meeting subject.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .subject roll call | meetbot |
 | .mangle2 |  Research version of mangle  |  | translate |
 | .movie<br>.imdb | <br>    Returns some information about a movie, like Title, Year, Rating, Genre and IMDB Link.<br>     | .movie Movie Title | movie |
-| .npl | Shows the time from NPL's SNTP server. |  | clock |
 | .nws |  Look up weather watches, warnings, and advisories.  |  | nws |
 | .o<br>.urban | Call a webservice. | .o servicename arg1 arg2 arg3 | oblique |
 | .part | Part the specified channel. This is an admin-only command. | .part #example | admin |
@@ -61,19 +58,19 @@
 | .slap<br>.slaps | .slap <target> - Slaps <target> |  | slap |
 | .snippet | *No documentation found.* |  | oblique |
 | .spellcheck<br>.spell | <br>    Says whether the given word is spelled correctly, and gives suggestions if<br>    it's not.<br>     | .spellcheck stuff | spellcheck |
-| .bomb | <br>    Put a bomb in the specified user's pants. They will be kicked if they<br>    don't guess the right wire fast enough.<br>     |  | bomb |
 | .startmeeting | <br>    Start a meeting.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .startmeeting title or .startmeeting | meetbot |
 | .startrss |  Begin reading RSS feeds  |  | rss |
 | .suggest | Suggest terms starting with given input |  | search |
 | .t<br>.time | Returns the current time. | .t UTC | clock |
-| .tock | Shows the time from the USNO's atomic clock. |  | clock |
 | .topic | <br>    This gives ops the ability to change the topic.<br>     |  | adminchannel |
 | .tr | Translates a phrase, with an optional language hint. |  | translate |
 | .u | Look up unicode information. | .u 203D | codepoints |
 | .unban | <br>    This give admins the ability to unban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
 | .unquiet | <br>   This gives admins the ability to unquiet a user.<br>   The bot must be a Channel Operator for this command to work<br>    |  | adminchannel |
 | .channeltz | <br>    Set the preferred time zone for the channel.<br>     |  | clock |
-| .settz | <br>    Set your preferred time zone. Most timezones will work, but it's best to use<br>    one from http://dft.ba/-tz<br>     |  | clock |
+| .setchanneltimeformat<br>.setctf | <br>    Sets your preferred format for time. Uses the standard strftime format. You<br>    can use http://strftime.net or your favorite search engine to learn more.<br>     | .settf %FT%T%z | clock |
+| .settz | <br>    Set your preferred time zone. Most timezones will work, but it's best to<br>    use one from http://dft.ba/-tz<br>     |  | clock |
+| .settimeformat<br>.settf | <br>    Sets your preferred format for time. Uses the standard strftime format. You<br>    can use http://strftime.net or your favorite search engine to learn more.<br>     | .settf %FT%T%z | clock |
 | .setlocation<br>.setwoeid | Set your default weather location. | .setlocation Columbus, OH | weather |
 | .version | Display the latest commit version, if Willie is running in a git repo. |  | version |
 | .wa | Wolfram Alpha calculator | .wa circumference of the sun * pi | calc |

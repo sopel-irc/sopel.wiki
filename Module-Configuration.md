@@ -5,12 +5,40 @@ will not be shown here.
 
 Modules
 =======
-meetbot
--------
-| [meetbot] | example | purpose |
+github
+------
+| [github] | example | purpose |
+| -------- | ------- | ------- |
+| oauth_token | 5868e7af57496cc3ae255868e7af57496cc3ae25 | The OAuth token to connect to your github repo |
+| repo | embolalia/willie | The GitHub repo you're working from. |
+radio
+-----
+| [radio] | example | purpose |
+| ------- | ------- | ------- |
+| URL | http://127.0.0.1:8000/ | URL to the ShoutCAST administration page |
+| sID | 1 | Stream ID (only required for multi-stream servers.) |
+url
+---
+| [url] | example | purpose |
+| ---- | ------- | ------- |
+| exclude | https?://git\.io/.* | A list of regular expressions for URLs for which the title should not be shown. |
+| exclusion_char | ! | A character (or string) which, when immediately preceding a URL, will stop the URL's title from being shown. |
+admin
+-----
+| [admin] | example | purpose |
+| -------- | ------- | ------- |
+| hold_ground | False | Auto re-join on kick |
+twit
+----
+These values are all found by signing up your bot at
+[api.twitter.com](http://api.twitter.com).
+
+| [twitter] | example | purpose |
 | --------- | ------- | ------- |
-| meeting_log_path | /home/willie/www/meetings | Path to meeting logs storage directory (should be an absolute path, accessible on a webserver) |
-| meeting_log_baseurl | http://example.com/~willie/meetings | Base URL for the meeting logs directory |
+| consumer_key | 09d8c7b0987cAQc7fge09 | OAuth consumer key |
+| consumer_secret | LIaso6873jI8Yasdlfi76awer76yhasdfi75h6TFJgf | OAuth consumer secret |
+| access_token | 564018348-Alldf7s6598d76tgsadfo9asdf56uUf65aVgdsf6 | OAuth access token |
+| access_token_secret | asdfl7698596KIKJVGvJDcfcvcsfdy85hfddlku67 | OAuth access token secret |
 bucket
 ------
 It is highly recommended that you run the configuration utility on this
@@ -25,42 +53,14 @@ information on this module at https://github.com/embolalia/willie/wiki/The-Bucke
 | db_name | bucket | The name of the database you will use |
 | literal_path | /home/willie/www/bucket | The path in which to store output of the literal command |
 | literal_baseurl | http://example.net/~willie/bucket | The base URL for literal output |
-github
-------
-| [github] | example | purpose |
-| -------- | ------- | ------- |
-| oauth_token | 5868e7af57496cc3ae255868e7af57496cc3ae25 | The OAuth token to connect to your github repo |
-| repo | embolalia/willie | The GitHub repo you're working from. |
-url
----
-| [url] | example | purpose |
-| ---- | ------- | ------- |
-| exclude | https?://git\.io/.* | A list of regular expressions for URLs for which the title should not be shown. |
-| exclusion_char | ! | A character (or string) which, when immediately preceding a URL, will stop the URL's title from being shown. |
-admin
------
-| [admin] | example | purpose |
-| -------- | ------- | ------- |
-| hold_ground | False | Auto re-join on kick |
-radio
------
-| [radio] | example | purpose |
-| ------- | ------- | ------- |
-| URL | http://127.0.0.1:8000/ | URL to the ShoutCAST administration page |
-| sID | 1 | Stream ID (only required for multi-stream servers.) |
 bugzilla
 --------
 | [bugzilla] | example | purpose |
 | ---- | ------- | ------- |
 | domains | bugzilla.redhat.com,bugzilla.mozilla.org | A list of Bugzilla issue tracker domains |
-twit
-----
-These values are all found by signing up your bot at
-[api.twitter.com](http://api.twitter.com).
-
-| [twitter] | example | purpose |
+meetbot
+-------
+| [meetbot] | example | purpose |
 | --------- | ------- | ------- |
-| consumer_key | 09d8c7b0987cAQc7fge09 | OAuth consumer key |
-| consumer_secret | LIaso6873jI8Yasdlfi76awer76yhasdfi75h6TFJgf | OAuth consumer secret |
-| access_token | 564018348-Alldf7s6598d76tgsadfo9asdf56uUf65aVgdsf6 | OAuth access token |
-| access_token_secret | asdfl7698596KIKJVGvJDcfcvcsfdy85hfddlku67 | OAuth access token secret |
+| meeting_log_path | /home/willie/www/meetings | Path to meeting logs storage directory (should be an absolute path, accessible on a webserver) |
+| meeting_log_baseurl | http://example.com/~willie/meetings | Base URL for the meeting logs directory |
