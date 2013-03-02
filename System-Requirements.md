@@ -6,7 +6,7 @@ Willie has no external dependencies, besides Python. However, some of the module
 * [feedparser](https://code.google.com/p/feedparser/) - nws, rss
 * [pytz](https://launchpad.net/pytz) - remind
 * [lxml](https://github.com/lxml/lxml) - xkcd
-* [reddit](https://github.com/mellort/reddit_api) - reddit-info
+* [praw](https://github.com/praw-dev/praw) - reddit-info
 * [enchant](http://packages.python.org/pyenchant/) - spellcheck
 * [tweepy](https://github.com/tweepy/tweepy) - twitter
 
