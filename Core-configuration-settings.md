@@ -1,4 +1,4 @@
-Below is a list of all known configuration options for the core bot. In the ocnfig file, lists are separated by commas without spaces. True/False values can be specified with the word True or False.
+Below is a list of all known configuration options for the core bot. In the config file, lists are separated by commas without spaces. True/False values can be specified with the word True or False.
 
 ## Settings list
 | Name | Purpose | Example |
