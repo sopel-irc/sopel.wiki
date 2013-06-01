@@ -6,7 +6,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Language | Python | Python | Python |
 | OS Support | Linux, Windows | Linux | ? |
 | License | EFL2 | EFL2 | EFL2 |
-| Last stable release | 3.2.0, April 2013 | N/A^[1](#note1) | N/A^[1](#note1) |
+| Last stable release | 3.2.0, April 2013 | [N/A](#note1) | [N/A](#note1) |
 | Download sources | Fedora, AUR, PIP, Git, tarball | Git, tarball | Git, tarball |
 | Dynamic module reloading | Yes | Yes | Yes |
 | Documented module API | [Yes](http://willie.dftba.net/docs) | No | No
