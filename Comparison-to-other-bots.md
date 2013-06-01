@@ -10,7 +10,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Download sources | Fedora, AUR, PIP, Git, tarball | Git, tarball | Git, tarball |
 | Dynamic module reloading | Yes | Yes | Yes |
 | Documented module API | [Yes](http://willie.dftba.net/docs) | No | No
-| IDE-friendly API | Soon | No | No |
+| IDE-friendly API | [Soon](#note2) | No | No |
 | SSL support | Yes | No | No |
 | Quickstart wizard | Yes | No | No |
 | Configuration | INI-like, dynamic | Python, static | Python, static |
@@ -24,13 +24,14 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Bot administration authentication | nick, hostmask | nick, hostmask | nick |
 | Channel administration authentication | IRC modes | Freenode services | N/A |
 
-<a name=note1 />1. phenny and jenni do not have discrete versioned releases. They are available as git repos or snapshot tarballs only.
+1. <a name=note1 />phenny and jenni do not have discrete versioned releases. They are available as git repos or snapshot tarballs only.
+2. <a name=note2 />With the upcoming version 4.0.0, Willie will support decorators for setting attributes on callables. This gives IDEs a better idea of what's available and necessary for them.
 
 # Module features
 | Feature | Willie | jenni | phenny |
 | ------- | ------ | ----- | ------ |
 | Dynamic topic masks | Yes | No | No |
-| Clock with per-user time zones | Yes, dynamic zones | Yes, staic zones | Yes, static zones |
+| Clock with per-user time zones | Yes, dynamic zones | Yes, static zones | Yes, static zones |
 | Clock with per-channel time zones | Yes, dynamic zones | No | No |
 | Weather information | Yahoo!, configurable default location | NOAA | NOAA |
 | Meeting bot | Yes | No | No |
