@@ -7,7 +7,7 @@ Willie is an easy-to-use IRC bot, written in Python. It's designed to be easy to
 
 ***
 
-- [Arguments reference](wiki/Command-Line-Arguments)
+- [Command line arguments reference](wiki/Command-Line-Arguments)
 - [Core configuration settings reference](wiki/Core-configuration-settings)
 - [Module configuration settings listing](wiki/Module-Configuration)
 - [General commands listing](wiki/Commands)
