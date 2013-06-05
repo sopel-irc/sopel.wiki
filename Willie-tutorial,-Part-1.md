@@ -1,8 +1,14 @@
 #Willie Tutorial Part 1: Installation and first run
 
+**Important**: This guide is written for version 4.0, which is soon to be
+released. The instructions in this guide will not all work on previous versions,
+or anything other than a clone of the current repository.
+
 This tutorial is intended to give you an overview of all the features Willie
 has to offer. In this part, we'll start by getting Willie running, and then
-make a simple Hello, world! complete with proper documentation.
+make a simple Hello, world! complete with proper documentation. This guide
+assumes you are running version 4.0 or higher of Willie. (You can find this by
+giving Willie the `.version` command.)
 
 This guide assumes you have at least some familiarity with programming. You
 should know the basics of what functions are and stuff like that. Since Willie

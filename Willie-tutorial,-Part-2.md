@@ -17,7 +17,7 @@ above, make a file called `helloworld.py`. In it, put the following and save:
 
     @willie.module.command('helloworld')
     def helloworld(bot, trigger):
-        willie.say('Hello, world!')
+        bot.say('Hello, world!')
 
 The first line imports the `willie` library. In this module, we only really
 need this for the next line. This is called a decorator, and associates the
@@ -52,7 +52,7 @@ Let's take a look at another short example:
 
     @module.command('echo')
     def echo(bot, trigger):
-        willie.reply(trigger.group(2))
+        bot.reply(trigger.group(2))
 
 There are a few new concepts here. One is that I've imported the decorator a
 bit differently. This is pretty standard in Python. You could also do
@@ -87,7 +87,7 @@ sees. Here's an example:
 
     @module.rule('hello!?')
     def hi(bot, trigger):
-        willie.say('Hi, ' + trigger.nick)
+        bot.say('Hi, ' + trigger.nick)
 
 The rule, `hello!?`, matches the word "hello", possibly followed by an 
 exclaimation point. So if someone says either "hello" or "hello!", this
