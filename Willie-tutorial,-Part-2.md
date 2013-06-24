@@ -15,17 +15,18 @@ above, make a file called `helloworld.py`. In it, put the following and save:
 
     import willie
 
-    @willie.module.command('helloworld')
     def helloworld(bot, trigger):
         bot.say('Hello, world!')
+    helloworld.commands = ['helloworld']
 
 The first line imports the `willie` library. In this module, we only really
-need this for the next line. This is called a decorator, and associates the
-command "helloworld" with the function that comes right after it. A command in
-Willie is triggered when a line said in a channel starts with a period,
-followed by the command (the prefix can be changed in the config file). 
+need this for the next line. Below the function definition, we define a function
+attribute, commands.  A command in Willie is triggered when a line said in a 
+channel starts with a period, followed by the command (the prefix can be changed in 
+the config file). If this command matches with one of the commands attributes of
+a function in a module, that function is executed. 
 
-The next line defines a function, which takes two arguments. This is the
+`def helloworld(bot,trigger)` defines a function, which takes two arguments. This is the
 signature you'll see in nearly every function in Willie modules. The first
 argument is usually called `bot`, and it represents the Willie instance you're
 running. It includes functions like `msg` and `say`, which we used above, that
@@ -39,11 +40,12 @@ The last line does exactly as you'd expect; it says "Hello, world!" in the
 channel where the command was triggered. In other words, if someone says
 `.helloworld`, Willie will say `Hello, world!`.
 
-As a side note, `willie.module` also has a `commands` decorator, which you can
-use to give a callable more than one command. For example,
-`@willie.module.commands('helloworld', 'hiworld')` would make this get
-triggered by either `.helloworld` or `.hiworld`.
+_Deprecated_
 
+_As a side note, `willie.module` also has a `commands` decorator, which you can
+use to give a callable more than one command. For example,
+`@willie.module.commands('helloworld', 'hiworld')` would make this
+triggered by either `.helloworld` or `.hiworld`_
 ## Simple arguments
 
 Let's take a look at another short example:
