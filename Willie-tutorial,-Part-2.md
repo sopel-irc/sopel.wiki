@@ -154,7 +154,7 @@ have one that looks something like this:
     http://willie.dfbta.net
     """
 
-The tripple quotes are Python's way of having a string across multiple lines.
+The triple quotes are Python's way of having a string across multiple lines.
 Yours doesn't have to look exactly like this, of course, but it'll give you a
 general idea of what to include.
 
