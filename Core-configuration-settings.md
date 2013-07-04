@@ -28,3 +28,5 @@ Below is a list of all known configuration options for the core bot. In the conf
 | host_blocks | A list of hostmasks which Willie should ignore. Regular expression syntax is used. | .\*@.\*\\.spam\\.net |
 | prefix | The prefix to add to the beginning of commands. (i.e, the `.` in `.t`) Regular expression syntax is used. | \\. |
 | modes | User modes to set on connection. | BT |
+| logdir | Directory in which to place logs. | /home/you/.willie/logs/or/something |
+| log_raw | False if you do not want to keep a log of the raw lines as sent to and received from the server | False |
