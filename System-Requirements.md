@@ -7,7 +7,7 @@ Willie has no external dependencies, besides Python. However, some of the module
 * [lxml](https://github.com/lxml/lxml) - xkcd, weather
 * [praw](https://github.com/praw-dev/praw) - reddit-info
 * [enchant](http://packages.python.org/pyenchant/) - spellcheck
-* [pygeoip]() - ip. You will also need the appropriate database files, which Willie will download automatically if they are not found.
+* [pygeoip](https://github.com/appliedsec/pygeoip) - ip. You will also need the appropriate database files, which Willie will download automatically if they are not found.
 
 Most of these packages can be installed via your Linux distribution's software repository, or through the `pip` command (which is also probably in your repo). If you install Willie through your distribution's package manager (on Fedora or Arch), all of these dependencies will be installed for you.
 
