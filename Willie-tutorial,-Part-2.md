@@ -14,7 +14,7 @@ A "Hello, world" command is very simple in willie. In the folder I mentioned
 above, make a file called `helloworld.py`. In it, put the following and save:
 
     import willie
-    @willie.module.command('helloworld')
+    @willie.module.commands('helloworld')
     def helloworld(bot, trigger):
         bot.say('Hello, world!')
 
@@ -44,7 +44,7 @@ Let's take a look at another short example:
 
     from willie import module
 
-    @module.command('echo')
+    @module.commands('echo')
     def echo(bot, trigger):
         bot.reply(trigger.group(2))
 
