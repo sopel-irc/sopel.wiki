@@ -86,7 +86,7 @@ Your configuration file will be stored in `~/.willie`. The file will be called
 running `willie -w`. You can also get just the database config options with
 `willie --configure-database` and the module options with
 `willie --configure-modules`. You can specify another configuration file with
-`willie -c filename`. This works bot for the configuration utility and for
+`willie -c filename`. This works both for the configuration utility and for
 running the bot. This way, you can keep multiple different config files for
 different networks, for example. You can see a list of all these options by
 running `willie -h` or `willie --help`.
