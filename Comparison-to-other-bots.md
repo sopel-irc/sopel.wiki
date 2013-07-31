@@ -15,7 +15,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Quickstart wizard | Yes | No | No |
 | Configuration | INI-like, dynamic | Python, static | Python, static |
 | Daemonizable | Yes | No | No |
-| Daemonizable with systemd | Soon | No | No |
+| Daemonizable with systemd | Yes | No | No |
 | Persistent user/channel settings database | Yes | No | No |
 | Safe inter-module communication | Yes | No | No |
 | RFC-compliant nick comparison | Yes | No | No |
