@@ -118,7 +118,7 @@ a message but from within the bot itself, `say` and `reply` don't work at all
 (they wouldn't know where they're replying to). 
 
 It's a good idea that you check that things like config options you rely on
-later are here and valid. We'll talk about memory keys and the databse later
+later are here and valid. We'll talk about memory keys and the database later
 on, and setting those up is often done in this function.
 
 If you find a problem with something here - a vital config option is missing or
