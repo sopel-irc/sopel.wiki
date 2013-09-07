@@ -25,8 +25,10 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Channel administration authentication | IRC modes | Freenode services | N/A |
 | Unit testing system for core functionality | Yes | No | No |
 | Unit testing system for user modules | Yes | No | No |
+| [IRCv3](http://ircv3.org) support (including SASL authentication) | [Coming soon](#note2) | No | No |
 
 1. <a name=note1 />phenny and jenni do not have discrete versioned releases. They are available as git repos or snapshot tarballs only.
+2. <a name=note2 />Support is available in development, and is to be included in the next release.
 
 # Module features
 | Feature | Willie | jenni | phenny |
