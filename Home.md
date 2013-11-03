@@ -1,8 +1,6 @@
 Willie is an easy-to-use IRC bot, written in Python. It's designed to be easy to use, easy to run, and easy to make new features for. This wiki contains information about all the commands and features that are currently included.
 
 - Tutorial, from installing to advanced module writing: [Part 1](wiki/Willie-tutorial,-Part-1) | [Part 2](wiki/Willie-tutorial,-Part-2) | [Part 3](wiki/Willie-tutorial,-Part-3) | [Part 4](wiki/Willie-tutorial,-Part-4)
-- Example usage
-- Installing modules
 - [Full API documentation](http://willie.dftba.net/docs)
 - [System requirements and dependencies](wiki/System-Requirements)
 - [Project website](http://willie.dftba.net)
@@ -14,3 +12,4 @@ Willie is an easy-to-use IRC bot, written in Python. It's designed to be easy to
 - [Module configuration settings listing](wiki/Module-Configuration)
 - [General commands listing](wiki/Commands)
 - [Meetbot commands listing](wiki/Using-the-meetbot-module)
+- [IRCv3 compatibility](wiki/IRCv3-Compatibility)
