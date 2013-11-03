@@ -1,5 +1,7 @@
 Willie is, by and large, compatible with Phenny and Jenni. It is a goal of the project that modules written for those bots will work with Willie, with a minimal amount of effort.
 
+Note that the arguments to Willie callables are conventionally referred to as `bot` and `trigger`. These are functionally the same as the `phenny` and `input` passed to phenny callables, and either naming convention will work.
+
 Prior to the release of Willie v4.1.0, the following compatibility issues were known:
 
 * Willie uses unicode more frequently and consistently than phenny or jenni. `trigger` objects entering your callables will be unicode, and messages sent with `write`, `say`, `msg`, etc. must also be unicode objects.
