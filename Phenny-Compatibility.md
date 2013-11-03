@@ -28,3 +28,6 @@ These only affect a small number of modules, and/or will fail gracefully
 |`args[1]`|`trigger.sender`|
 
 There may be other issues, but they are not known at this time.
+
+TODO: The following members of the `Jenni` class are used in jenni, and may or may not be present or have analogs in Willie. More research is needed:
+rfn, rdb, reminders, bot, doc, data, variables, notice
