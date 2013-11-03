@@ -4,7 +4,7 @@ Note that the arguments to Willie callables are conventionally referred to as `b
 
 Prior to the release of Willie v4.1.0, the following compatibility issues were known:
 
-* Willie uses unicode more frequently and consistently than phenny or jenni. `trigger` objects entering your callables will be unicode, and messages sent with `write`, `say`, `msg`, etc. must also be unicode objects.
+* Willie uses unicode more frequently and consistently than Phenny. `trigger` objects entering your callables will be unicode, and messages sent with `write`, `say`, `msg`, etc. must also be unicode objects.
 * Configuration files are incompatible. A tool exists to assist in converting them to Willie's newer, more versatile format.
 * Imports of `web` and `tools` must be changed to `willie.web` and `willie.tools` respectively (or `from willie import web, tools`).
 * Phenny's `last_seen_uri` and `seen` are replaced by Willie's [memory system](https://github.com/embolalia/willie/wiki/Willie-tutorial,-Part-4). Modules using them will likely still work, but may not interoperate with newer modules as expected.
