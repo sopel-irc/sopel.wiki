@@ -20,7 +20,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Safe inter-module communication | Yes | No | No |
 | RFC-compliant nick comparison | Yes | No | No |
 | Command rate-limiting | Yes | Yes | No |
-| Command rate-limit override system | Yes | No | No |
+| Command rate-limit override system | Yes | [Partially](#note2) | No |
 | Bot administration authentication | nick, hostmask | nick, hostmask | nick |
 | Channel administration authentication | IRC modes | Freenode services | N/A |
 | Unit testing system for core functionality | Yes | No | No |
@@ -31,6 +31,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 
 1. <a name=note1 />phenny and jenni do not have discrete versioned releases. They are available as git repos or snapshot tarballs only.
 2. <a name=note2 />Support is available in development, and is to be included in the next release.
+3. <a name=note3 />"Admins" in jenni are not restricted by rate limits.
 
 # Module features
 | Feature | Willie | jenni | phenny |
