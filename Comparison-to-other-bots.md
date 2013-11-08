@@ -5,7 +5,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | ------- | ------ | ----- | ------ |
 | Language | Python | Python | Python |
 | OS Support | Linux, Windows | Linux | ? |
-| License | EFL2 | EFL2 | EFL2 |
+| License | EFLv2 | EFLv2 | EFLv2 |
 | Last stable release | 4.0.0; June 2013 | [N/A](#note1) | [N/A](#note1) |
 | Download sources | Fedora, AUR, PIP, Git, tarball | Git, tarball | Git, tarball |
 | Dynamic module reloading | Yes | Yes | Yes |
@@ -25,6 +25,7 @@ This is an incomplete comparison of Willie, jenni, and phenny.
 | Channel administration authentication | IRC modes | Freenode services | N/A |
 | Unit testing system for core functionality | Yes | No | No |
 | Unit testing system for user modules | Yes | No | No |
+| Block Disruptive Users | [Yes](https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people) | [Yes](https://github.com/myano/jenni/wiki/Blocks) | No
 | [IRCv3](http://ircv3.org) support (including SASL authentication) | [Coming soon](#note2) | No | No |
 | IPv6 | [In development](#note2) | No | No |
 
