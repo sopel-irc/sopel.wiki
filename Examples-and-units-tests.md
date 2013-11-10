@@ -63,7 +63,7 @@ Although only the first example will be added to the .help command, as many `@ex
 
 We could for example add a test for the edge condition of calling .hello with no arguments.
 
-    @willie.module.example('.hello', '')
+    @willie.module.example('.hello', 'Hello, !')
 
 And then we can rerun the tests without restarting Willie or even reloading the module. Instantly seeing that the result was not what was expected and what the difference between expectation and reality was.
 
