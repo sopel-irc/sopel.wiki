@@ -27,8 +27,8 @@ This is an incomplete comparison of Willie, jenni, phenny, Supybot, and eggdrop.
 | Unit testing system for core functionality | Yes    | No               | No               | ?                | ?                |
 | Unit testing system for user modules | Yes          | No               | No               | ?                | ?                |
 | Block Disruptive Users           | [Yes](https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people) | [Yes](https://github.com/myano/jenni/wiki/Blocks) | No | ? | ? |
-| [IRCv3](http://ircv3.org) support (including SASL authentication) | [Coming soon](#note2) | No | No | No     | No               |
-| IPv6                             | [Coming soon](#note2) | No          | No               | Yes              | ?                |
+| [IRCv3](http://ircv3.org) support (including SASL authentication) | Yes | No | No | No     | No               |
+| IPv6                             | Yes | No          | No               | Yes              | ?                |
 
 1. <a name=note1 />phenny and jenni do not have discrete versioned releases. They are available as git repos or snapshot tarballs only.
 2. <a name=note2 />Support is available in development, and is to be included in the next release.
