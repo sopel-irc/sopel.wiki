@@ -6,7 +6,7 @@
 | .bytes | Show the input as pretty printed bytes. | .bytes ㋡ | codepoints |
 | .c<br>.calc | Google calculator. | .c 5 + 3 | calc |
 | .chairs | <br>    Set the meeting chairs.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .chairs Tyrope Jason elad | meetbot |
-| .commands | Return a list of Willie's commands |  | info |
+| .commands | Return a list of Willie's commands |  | help |
 | .roll<br>.dice<br>.d | <br>    .dice <formula> - Rolls dice using the XdY format, also does basic math and<br>    drop lowest (XdYvZ).<br>     |  | dice |
 | .duck<br>.ddg | Queries Duck Duck Go for the specified input. |  | search |
 | .endmeeting | <br>    End a meeting.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .endmeeting | meetbot |
