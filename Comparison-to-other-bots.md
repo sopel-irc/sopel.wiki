@@ -3,7 +3,7 @@ This is an incomplete comparison of Willie, jenni, phenny, Supybot, and eggdrop.
 # Core features
 | Feature                          | Willie           | jenni            | phenny           | Supybot          | Eggdrop          |
 | -------------------------------- | ---------------- | ---------------- | ---------------- | ---------------- | ---------------- |
-| Language                         | Python 2.7       | Python 2.4-2.7   | Python 2.4-2.7   | Python 2.3-2.7   | C, Tcl           |
+| Language                         | Python 2.7<br>Python 3       | Python 2.4-2.7   | Python 2.4-2.7   | Python 2.3-2.7   | C, Tcl           |
 | OS Support                       | Cross-platform   | Linux            | ?                | Cross-platform   | Cross-platform   |
 | License                          | EFLv2            | EFLv2            | EFLv2            | BSD 2-clause     | GPL              |
 | Last stable release              | 4.1.0; November 2013 | [N/A](#note1) | [N/A](#note1)    | 0.83.4.1; September 2012 | 1.6.21; October 2011 |
