@@ -18,3 +18,4 @@ Willie is an easy-to-use IRC bot, written in Python. It's designed to be easy to
 - [General commands listing](wiki/Commands)
 - [Meetbot commands listing](wiki/Using-the-meetbot-module)
 - [IRCv3 compatibility](wiki/IRCv3-Compatibility)
+- [Comparison with other IRC bots](wiki/Comparison-to-other-bots)
