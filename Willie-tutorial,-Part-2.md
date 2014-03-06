@@ -13,10 +13,13 @@ other folders for it to look in by modifying your config file.
 A "Hello, world" command is very simple in willie. In the folder I mentioned
 above, make a file called `helloworld.py`. In it, put the following and save:
 
-    import willie
-    @willie.module.commands('helloworld')
-    def helloworld(bot, trigger):
-        bot.say('Hello, world!')
+```python
+import willie
+
+@willie.module.commands('helloworld')
+def helloworld(bot, trigger):
+    bot.say('Hello, world!')
+```
 
 The first line imports the `willie` library. In this module, we only really
 need this for the next line. This is called a decorator, and associates the command "helloworld" 
