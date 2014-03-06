@@ -45,11 +45,13 @@ As a side note, `willie.module` also has a commands decorator, which you can use
 
 Let's take a look at another short example:
 
-    from willie import module
+```python
+from willie import module
 
-    @module.commands('echo')
-    def echo(bot, trigger):
-        bot.reply(trigger.group(2))
+@module.commands('echo')
+def echo(bot, trigger):
+    bot.reply(trigger.group(2))
+```
 
 There are a few new concepts here. One is that I've imported the decorator a
 bit differently. This is pretty standard in Python. You could also do
@@ -80,11 +82,13 @@ To make a callable trigger on a rule, use the `@willie.module.rule` decorator.
 It takes a string with a regex in it, and matches that against the lines it
 sees. Here's an example:
 
-    from willie import module
+```python
+from willie import module
 
-    @module.rule('hello!?')
-    def hi(bot, trigger):
-        bot.say('Hi, ' + trigger.nick)
+@module.rule('hello!?')
+def hi(bot, trigger):
+    bot.say('Hi, ' + trigger.nick)
+```
 
 The rule, `hello!?`, matches the word "hello", possibly followed by an 
 exclaimation point. So if someone says either "hello" or "hello!", this
@@ -149,13 +153,15 @@ description of what the functions in the file do, and information about the
 copyright and licensing on the file. Most of the modules that come with Willie
 have one that looks something like this:
 
-    """
-    sample.py - A sample Willie module
-    Copyright 2013, Edward Powell - embolalia.net
-    Licensed under the Eiffel Forum License 2.
+```python
+"""
+sample.py - A sample Willie module
+Copyright 2013, Edward Powell - embolalia.net
+Licensed under the Eiffel Forum License 2.
 
-    http://willie.dfbta.net
-    """
+http://willie.dfbta.net
+"""
+```
 
 The triple quotes are Python's way of having a string across multiple lines.
 Yours doesn't have to look exactly like this, of course, but it'll give you a
