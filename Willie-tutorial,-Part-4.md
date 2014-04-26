@@ -33,9 +33,10 @@ modules the bot ships with is `last_seen_url` which, as you'd expect, contains
 the last seen URL. They key itself is a Python dict of channel names to the
 last URL seen in that channel. So when the `.duck` command wants to update it,
 it uses this line of code:
-
-    bot.reply(url)
-    bot.memory['last_seen_url'][trigger.sender] = url
+```Python
+bot.reply(url)
+bot.memory['last_seen_url'][trigger.sender] = url
+```
 
 Where `trigger.sender`, as you'll recall, is the channel (or nick, if a PM)
 the message came from, and `url` is the result from the search.
@@ -53,14 +54,16 @@ module you want to write) doesn't have to handle shortened links or `.title`
 itself. And thanks to memory, this magic is pretty simple to perform. We start
 in `youtube.py`'s `setup` function:
 
-    def setup(bot):
-        regex = re.compile('(youtube.com/watch\S*v=|youtu.be/)([\w-]+)')
-        if not bot.memory.contains('url_callbacks'):
-            bot.memory['url_callbacks'] = {regex, ytinfo}
-        else:
-            exclude = bot.memory['url_callbacks']
-            exclude[regex] = ytinfo
-            bot.memory['url_callbacks'] = exclude
+```Python
+def setup(bot):
+    regex = re.compile('(youtube.com/watch\S*v=|youtu.be/)([\w-]+)')
+    if not bot.memory.contains('url_callbacks'):
+        bot.memory['url_callbacks'] = {regex, ytinfo}
+    else:
+        exclude = bot.memory['url_callbacks']
+        exclude[regex] = ytinfo
+        bot.memory['url_callbacks'] = exclude
+```
 
 The first thing we do is compile a regular expression which matches YouTube
 video links. The rest of the function is just making sure that a memory key
@@ -76,12 +79,13 @@ Next, we need to see how the `ytinfo` function works. We only need to see four
 lines of it to get the gist; the rest is just retrieving the information from
 YouTube.
 
-    @rule('.*(youtube.com/watch\S*v=|youtu.be/)([\w-]+).*')
-    def ytinfo(bot, trigger, found_match=None):
-        match = found_match or trigger
-        vid_id = match.group(2)
-        #stuff
-
+```Python
+@rule('.*(youtube.com/watch\S*v=|youtu.be/)([\w-]+).*')
+def ytinfo(bot, trigger, found_match=None):
+    match = found_match or trigger
+    vid_id = match.group(2)
+    #stuff
+```
 The first line defines a rule that this function will trigger on. Note how it's
 the same as the one we associated with it in memory above. This way, this
 function will handle it directly when it sees it in the channel, rather than
