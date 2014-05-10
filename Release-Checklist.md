@@ -21,10 +21,10 @@ Then, run this:
 _USERNAME=embo
 
 ./setup.py sdist upload --sign && rm ~/.pypirc`
-export WILLIE_VERSION=$(python -c "import willie; print(willie.__version__)")`
-ssh $_USERNAME@embolalia.com "mkdir /var/www/willie/$WILLIE_VERSION; rm /var/www/willie/docs; ln -s /var/www/willie/$WILLIE_VERSION/docs /var/www/willie/docs"`
-ssh $_USERNAME@embolalia.com "cd /var/www/willie/files; wget -O willie-$WILLIE_VERSION.tar.gz https://github.com/embolalia/willie/archive/$WILLIE_VERSION.tar.gz"`
-cd docs; make html; scp -r build/html $_USERNAME@embolalia.com:/var/www/willie/$WILLIE_VERSION/docs`
+export WILLIE_VERSION=$(python -c "import willie; print(willie.__version__)")
+ssh $_USERNAME@embolalia.com "mkdir /var/www/willie/$WILLIE_VERSION; rm /var/www/willie/docs; ln -s /var/www/willie/$WILLIE_VERSION/docs /var/www/willie/docs"
+ssh $_USERNAME@embolalia.com "cd /var/www/willie/files; wget -O willie-$WILLIE_VERSION.tar.gz https://github.com/embolalia/willie/archive/$WILLIE_VERSION.tar.gz"
+cd docs; make html; scp -r build/html $_USERNAME@embolalia.com:/var/www/willie/$WILLIE_VERSION/docs
 ```
 
 Then, after you've done that, add `-git` to the version number, and push it up to GitHub.
