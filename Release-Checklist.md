@@ -20,7 +20,7 @@ Then, run this:
 # Your username on the willie.dftba.net server
 _USERNAME=embo
 
-./setup.py sdist upload --sign && rm ~/.pypirc`
+./setup.py sdist upload --sign && rm ~/.pypirc
 export WILLIE_VERSION=$(python -c "import willie; print(willie.__version__)")
 ssh $_USERNAME@embolalia.com "mkdir /var/www/willie/$WILLIE_VERSION; rm /var/www/willie/docs; ln -s /var/www/willie/$WILLIE_VERSION/docs /var/www/willie/docs"
 ssh $_USERNAME@embolalia.com "cd /var/www/willie/files; wget -O willie-$WILLIE_VERSION.tar.gz https://github.com/embolalia/willie/archive/$WILLIE_VERSION.tar.gz"
