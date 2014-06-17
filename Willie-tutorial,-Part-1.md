@@ -29,7 +29,7 @@ install from the AUR (you'll have to
 [Duck](http://lmddgtfy.net/?q=install%20from%20AUR) how to do that; I don't
 know the commands). On anything else, you can use `pip install willie`. (How to
 get pip will change based on your OS; on Linux, you can use your package
-manager. On Windows, [Duck it](lmddgtfy.net/?q=install%20pip%20on%20windows).)
+manager. On Windows, [Duck it](http://lmddgtfy.net/?q=install%20pip%20on%20windows).)
 Any of these methods will take care of installing Willie for you, and take care
 of any dependencies, so you can jump down to the [next section](#Configuring).
 
