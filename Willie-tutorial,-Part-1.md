@@ -1,9 +1,5 @@
 #Willie Tutorial Part 1: Installation and first run
 
-**Important**: This guide is written for version 4.0, which is soon to be
-released. The instructions in this guide will not all work on previous versions,
-or anything other than a clone of the current repository.
-
 This tutorial is intended to give you an overview of all the features Willie
 has to offer. In this part, we'll start by getting Willie running, and then
 make a simple Hello, world! complete with proper documentation. This guide
@@ -93,3 +89,5 @@ running `willie -h` or `willie --help`.
 
 Once you've finished the configuration tool, Willie will automatically start,
 connect to the network, and join the channels you specified.
+
+Want to learn how to write modules for Willie? [Continue to part 2!](https://github.com/embolalia/willie/wiki/Willie-tutorial%2C-Part-2)
