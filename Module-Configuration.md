@@ -31,7 +31,7 @@ admin
 twit
 ----
 These values are all found by signing up your bot at
-[api.twitter.com](http://api.twitter.com).
+[apps.twitter.com](http://apps.twitter.com).
 
 | [twitter] | example | purpose |
 | --------- | ------- | ------- |
