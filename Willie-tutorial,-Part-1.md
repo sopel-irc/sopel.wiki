@@ -27,12 +27,12 @@ know the commands). On anything else, you can use `pip install willie`. (How to
 get pip will change based on your OS; on Linux, you can use your package
 manager. On Windows, [Duck it](http://lmddgtfy.net/?q=install%20pip%20on%20windows).)
 Any of these methods will take care of installing Willie for you, and take care
-of any dependencies, so you can jump down to the [next section](#Configuring).
+of any dependencies, so you can jump down to the [next section](#first-run).
 
 
 You can also get the source in a .zip file. The latest stable version is
-available on our [website](willie.dftba.net). If you're familiar with git, you
-can clone our [repository](github.com/embolalia/willie) to get the latest code.
+available on our [website](http://willie.dftba.net). If you're familiar with git, you
+can clone our [repository](https://github.com/embolalia/willie) to get the latest code.
 With these methods, you have two options for running the bot. The first method
 is to simply run the `willie.py` file. We'll use the command `willie` in a few
 places further on in this tutorial; when you see that, just run `./willie.py`
