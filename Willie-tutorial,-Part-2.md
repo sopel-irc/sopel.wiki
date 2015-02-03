@@ -14,14 +14,14 @@ A "Hello, world" command is very simple in willie. In the folder I mentioned
 above, make a file called `helloworld.py`. In it, put the following and save:
 
 ```python
-import willie
+import willie.module
 
 @willie.module.commands('helloworld')
 def helloworld(bot, trigger):
     bot.say('Hello, world!')
 ```
 
-The first line imports the `willie` library. In this module, we only really
+The first line imports the `willie.module` library. In this module, we only really
 need this for the next line. This is called a decorator, and associates the command "helloworld" 
 with the function that comes right after it. A command in Willie is triggered when a line said 
 in a channel starts with a period, followed by the command (the prefix can be changed in the config file). 
