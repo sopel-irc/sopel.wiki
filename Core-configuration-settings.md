@@ -16,10 +16,6 @@ Below is a list of all known configuration options for the core bot. In the conf
 | owner | The IRC name of the owner of the bot. | Embolalia |
 | debug_target | The name of the channel to print debugging messages to, or stdio to print to the terminal | stdio |
 | verbose | Verbosity level. If None, all debug messages are discarded. Valid options are warning, verbose, and None | verbose |
-| nickserv_password | The bot's NickServ password | cecinestpasunepassword |
-| server_password | The password to connect to the server | None |
-| oper_name | The OPER username for the bot, if it is being given those privileges | Willie |
-| oper_pass | The OPER password for the bot, if it is being given those privileges | password1234 |
 | admins | The list of people (other than the owner) who can administer the bot | elad,Tyrope |
 | exclude | A list of modules which should not be loaded | bucket,reddit |
 | enable | A whitelist of the only modules you want to enable | admin,url |
@@ -30,3 +26,7 @@ Below is a list of all known configuration options for the core bot. In the conf
 | modes | User modes to set on connection. | BT |
 | logdir | Directory in which to place logs. | /home/you/.willie/logs/or/something |
 | log_raw | False if you do not want to keep a log of the raw lines as sent to and received from the server | False |
+| auth_method | The method to use to authenticate with the server. Can be `nickserv`, `authserv`, `sasl`, or `server` | sasl |
+| auth_username | The username/account to use to authenticate with the server. (May not apply, depending on `auth_method`.) | willie |
+| auth_password | The password to use to authenticate with the server. | hunter2 |
+| auth_target | The user to use for nickserv authentication | NickServ |
