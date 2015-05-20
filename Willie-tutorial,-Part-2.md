@@ -159,7 +159,7 @@ sample.py - A sample Willie module
 Copyright 2013, Edward Powell - embolalia.net
 Licensed under the Eiffel Forum License 2.
 
-http://willie.dfbta.net
+http://willie.dftba.net
 """
 ```
 
