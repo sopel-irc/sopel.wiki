@@ -1,3 +1,9 @@
+# This page is out of date!!
+Core configuration is now auto-doc'd. You can see it in the 6.0 alpha docs [here](http://willie.dftba.net/6.0.0a1/docs/).
+
+---
+---
+
 Below is a list of all known configuration options for the core bot. In the config file, lists are separated by commas without spaces. True/False values can be specified with the word True or False.
 
 ## Settings list
