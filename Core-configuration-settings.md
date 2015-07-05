@@ -1,5 +1,5 @@
 # This page is out of date!!
-Core configuration is now auto-doc'd. You can see it in the 6.0 alpha docs [here](http://willie.dftba.net/6.0.0a1/docs/).
+**Core configuration is now auto-doc'd. You can see it in the 6.0 alpha docs [here](http://willie.dftba.net/6.0.0a1/docs/).**
 
 ---
 ---
