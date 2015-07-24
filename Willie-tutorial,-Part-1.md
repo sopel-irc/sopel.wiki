@@ -55,7 +55,7 @@ To run Willie, just type the command `willie` in your terminal. The first time
 you run Willie, it will bring you through a quick setup wizard. Most of the
 questions should be pretty straightforward. When you see something in square
 brackets, that's the default setting, and you can just hit enter to keep it.
-When asked for the channels to conenct to, enter them one at a time, hitting
+When asked for the channels to connect to, enter them one at a time, hitting
 enter after each one. This wizard doesn't cover every option, only the ones
 which are needed to get the bot running. We maintain a [list](https://github.com/embolalia/willie/wiki/Core-configuration-settings)
 of all the options for the core of the bot, if you want to make other tweaks.
