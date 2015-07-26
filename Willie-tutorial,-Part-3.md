@@ -1,1 +1,1 @@
-Sopel-tutorial,-Part-3.md
+Page moved [here](Sopel-tutorial,-Part-3)
