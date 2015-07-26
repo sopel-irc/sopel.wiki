@@ -1,6 +1,9 @@
-# Willie tutorial, Part 3: The Config file, and the configure and setup functions
+# Sopel tutorial, Part 3: The Config file, and the configure and setup functions
 
-Willie has a config file, written in an INI-like format. It can provide
+**NOTE: This page has not yet been updated for 6.0. Much of it will no longer
+work, because the config module has been largely re-written**
+
+Sopel has a config file, written in an INI-like format. It can provide
 configuration options not just for the bot itself, but for modules as well.
 Here, we're going to cover how you can leverage that configuration, as well as
 how to make your module configurable in the wizard like we showed back in Part
@@ -13,7 +16,7 @@ of *keys* or *attributes*. If you open up your config file, you'll see
 something like this.
 
     [core]
-    nick = Willie
+    nick = Sopel
     host = irc.dftba.net
     use_ssl = False
     port = 6667
@@ -124,6 +127,6 @@ on, and setting those up is often done in this function.
 If you find a problem with something here - a vital config option is missing or
 something like that - which you can't recover from on your own, you may decide
 to throw some sort of exception, which will prevent the rest of the module from
-loading. (You can `import willie.config.ConfigurationError` and raise it for
+loading. (You can `import sopel.config.ConfigurationError` and raise it for
 this, if it's a problem with the config file.) This way, you can assume in the
 rest of your module that everything you check here is in order.

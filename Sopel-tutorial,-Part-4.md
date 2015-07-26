@@ -1,6 +1,10 @@
-# Willie tutorial, Part 4: Memory and URL info functions
+# Sopel tutorial, Part 4: Memory and URL info functions
 
-Communicating safely between modules can be very useful. Willie provides for
+**NOTE: This tutorial is being updated for 6.0. Most of it will work with 5.4.1
+or above, but below 6.0 you may need to replace "sopel" with "willie" in some
+places.**
+
+Communicating safely between modules can be very useful. Sopel provides for
 this with the Memory system. The intended use is for when you have volatile
 information which needs to be quickly and safely accessed and updated while the
 bot is running. In this part of the guide, we're going to cover how to use it.
@@ -23,7 +27,7 @@ One frequent use of memory is to keep track of the last URL that was seen in a
 channel. The bot currently ships with a `.title` command , found in `url.py`,
 which will give the title or other URL information on the last URL posted in
 the channel. The `url.py` module knows how to keep track of urls that other
-people say, but what about when Willie itself says a URL, like as the result of
+people say, but what about when Sopel itself says a URL, like as the result of
 the `.duck` command in `search.py`, which gives the first link from a
 DuckDuckGo search of a given query? The answer is to put that link into memory.
 
@@ -44,9 +48,9 @@ the message came from, and `url` is the result from the search.
 ## URL info functions
 
 One of the things that the memory system enables is advanced URL information.
-For example, Willie will respond to a link to a YouTube video with the not just
+For example, Sopel will respond to a link to a YouTube video with the not just
 the title, but the uploader, the time it was uploaded, the duration, and more.
-This part is simple enough. Where it gets interesting, though, is that Willie
+This part is simple enough. Where it gets interesting, though, is that Sopel
 will also do this in response to a *shortened* link, or other redirect link, to
 a YouTube video, and it even knows to do this when the last seen URL is from
 YouTube and someone uses `.title`. Yet `youtube.py` (or whatever simmilar
@@ -104,7 +108,7 @@ does. Here, what we're doing is saying that the variable `match` will be the
 argument.
 
 The fourth line takes advantage of Python's "duck typing". `trigger` is a
-Willie `Trigger` object, and `found_match` is a regular expression
+Sopel `Trigger` object, and `found_match` is a regular expression
 `MatchObject`. However, both of them define their `group` function to mean the
 same thing, so we can safely do `match.group(2)` and know that it's going to
 give us the second group from the regular expression match that created it.
