@@ -1,1 +1,1 @@
-Page moved [here](wiki/Sopel-tutorial,-Part-1)
+Page moved [here](Sopel-tutorial,-Part-1)
