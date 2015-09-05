@@ -2,7 +2,7 @@
 | -------- | ------- | ------- | ------ |
 | .ban | <br>    This give admins the ability to ban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
 | .bing | Queries Bing for the specified input. | .bing swhack | search |
-| .blocks | <br>    Manage Willie's blocking features.<br>    https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people<br>     |  | coretasks |
+| .blocks | <br>    Manage Willie's blocking features.<br>    https://github.com/sopel-irc/sopel/wiki/Making-Sopel-ignore-people<br>     |  | coretasks |
 | .bytes | Show the input as pretty printed bytes. | .bytes ㋡ | codepoints |
 | .c<br>.calc | Google calculator. | .c 5 + 3 | calc |
 | .chairs | <br>    Set the meeting chairs.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .chairs Tyrope Jason elad | meetbot |
