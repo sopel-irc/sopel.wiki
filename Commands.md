@@ -1,3 +1,9 @@
+### This list is very very out of date
+
+It is not maintained. The best way to get the list of available commands is with the `.command` command.
+
+----
+
 | Commands | Purpose | Example | Module |
 | -------- | ------- | ------- | ------ |
 | .ban | <br>    This give admins the ability to ban a user.<br>    The bot must be a Channel Operator for this command to work.<br>     |  | adminchannel |
