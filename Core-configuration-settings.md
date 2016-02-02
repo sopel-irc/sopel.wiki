@@ -1,5 +1,5 @@
 # This page is out of date!!
-**Core configuration is now auto-doc'd. You can see it in the 6.0 alpha docs [here](http://willie.dftba.net/6.0.0a1/docs/#the-core-configuration-section).**
+**Core configuration is now auto-doc'd. You can see it in the docs [here](https://sopel.chat/docs/config.html#the-core-configuration-section).**
 
 ---
 ---
