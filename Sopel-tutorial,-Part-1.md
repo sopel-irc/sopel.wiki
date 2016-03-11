@@ -24,7 +24,7 @@ can be described here. The API documentation is available
 
 The best way to get Sopel is to just `sudo pip install sopel` (leave out the
 `sudo` on Windows). If you don't have pip already installed, you should follow
-the instructions [here](http://pip.readthedocs.org/en/latest/installing.html)
+the instructions [here](http://pip.readthedocs.org/en/stable/installing/)
 to do so. If you get an error, our [download page](http://sopel.chat/download.html)
 has more instructions.
 
