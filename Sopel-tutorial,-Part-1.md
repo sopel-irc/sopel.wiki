@@ -30,6 +30,8 @@ has more instructions.
 
 ## First run
 
+> If you're running Sopel on windows, replace all following occurrences of 'sopel' with 'python sopel.py'
+
 To run Sopel, just type the command `sopel` in your terminal. The first time
 you run Sopel, it will bring you through a quick setup wizard. Most of the
 questions should be pretty straightforward. When you see something in square
