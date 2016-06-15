@@ -39,7 +39,7 @@ It is not maintained. The best way to get the list of available commands is with
 | .action | <br>    Log an action in the meeting log<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .action elad will develop a meetbot | meetbot |
 | .agreed | <br>    Log an agreement in the meeting log.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .agreed bowties are not cool | meetbot |
 | .info | <br>    Log an informational item in the meeting log<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .info all board members present | meetbot |
-| .link | <br>    Log a link in the meeing log.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .link http://example.com | meetbot |
+| .link | <br>    Log a link in the meeting log.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .link http://example.com | meetbot |
 | .subject | <br>    Change the meeting subject.<br>    https://github.com/embolalia/willie/wiki/Using-the-meetbot-module<br>     | .subject roll call | meetbot |
 | .mangle2 |  Research version of mangle  |  | translate |
 | .movie<br>.imdb | <br>    Returns some information about a movie, like Title, Year, Rating, Genre and IMDB Link.<br>     | .movie Movie Title | movie |
