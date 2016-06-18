@@ -58,4 +58,9 @@ running `sopel -h` or `sopel --help`.
 Once you've finished the configuration tool, Sopel will automatically start,
 connect to the network, and join the channels you specified.
 
+## Authentication
+
+Most IRC networks have a service that allows you to authenticate yourself as the owner of a username. This is configurable in sopel with these settings: [auth_method](https://sopel.chat/docs/config.html#sopel.config.core_section.CoreSection.auth_method), [auth_password](https://sopel.chat/docs/config.html#sopel.config.core_section.CoreSection.auth_password), [auth_target](https://sopel.chat/docs/config.html#sopel.config.core_section.CoreSection.auth_target), and [auth_username](https://sopel.chat/docs/config.html#sopel.config.core_section.CoreSection.auth_username).
+
+
 Want to learn how to write modules for Sopel? [Continue to part 2!](https://github.com/sopel-irc/sopel/wiki/Sopel-tutorial%2C-Part-2)
