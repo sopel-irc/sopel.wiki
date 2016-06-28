@@ -180,3 +180,7 @@ containing an example of a valid command. An example of an example might be
 Note that if you use the Python `sched` package from within your callable to schedule commands to execute in the future, your callable will not return until that scheduler has finished. Sopel will therefore not update its last-used time until that point.
 
 For commands that use `@sopel.module.rate`, it is better to use `threading.Timer()` instead of `sched.scheduler()` to ensure correct rate-limiting (see [issue 824](https://github.com/sopel-irc/sopel/issues/824)).
+
+___
+
+[Continue to part 3!](https://github.com/sopel-irc/sopel/wiki/Sopel-tutorial%2C-Part-3)
