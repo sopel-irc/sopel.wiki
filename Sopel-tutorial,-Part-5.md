@@ -92,3 +92,6 @@ And then we can rerun the tests without restarting Sopel or even reloading the m
 
 TODO
 
+___
+
+[Continue to part 6!](https://github.com/sopel-irc/sopel/wiki/Sopel-tutorial%2C-Part-6)
