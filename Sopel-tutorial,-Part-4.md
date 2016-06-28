@@ -117,3 +117,7 @@ and the regex we made trigger this function, are the same, the results of this
 line will be the same regardless of how this function was called. So we can, in
 just a few lines of code, get the video ID from the URL regardless of where
 this function was called.
+
+___
+
+[Continue to part 5!](https://github.com/sopel-irc/sopel/wiki/Sopel-tutorial%2C-Part-5)
