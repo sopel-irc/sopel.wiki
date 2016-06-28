@@ -39,7 +39,7 @@ brackets, that's the default setting, and you can just hit enter to keep it.
 When asked for the channels to connect to, enter them separated by commas
 (e.g. `#spam,#eggs,#cheese`) This wizard doesn't cover every option, only the
 ones which are needed to get the bot running. The core config settings are all
-[documented](http://sopel.chat/6.0.0a1/docs/#the-core-configuration-section),
+[documented](https://sopel.chat/docs/config.html#the-core-configuration-section),
 if you want to make other tweaks.
 
 Finally, it will ask you about configuration settings for modules. This will
