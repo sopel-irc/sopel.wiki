@@ -107,3 +107,7 @@ bad value. The next thing we do is configure the setting. If there's a bad
 value already in the config, or the user tries to put in a bad value, we'll
 ~~cast them into the Gorge of Eternal Peril~~ give them an error and ask them
 again.
+
+___
+
+[Continue to part 4!](https://github.com/sopel-irc/sopel/wiki/Sopel-tutorial%2C-Part-4)
