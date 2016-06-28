@@ -13,7 +13,7 @@ Sopel is an easy-to-use IRC bot, written in Python. It's designed to be easy to 
 ***
 
 - [Command line arguments reference](wiki/Command-Line-Arguments)
-- [Core configuration settings reference](wiki/Core-configuration-settings)
+- [Core configuration settings reference](https://sopel.chat/docs/config.html#the-core-configuration-section)
 - [Module configuration settings listing](wiki/Module-Configuration)
 - [General commands listing](wiki/Commands)
 - [Meetbot commands listing](wiki/Using-the-meetbot-module)
