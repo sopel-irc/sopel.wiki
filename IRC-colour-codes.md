@@ -1,4 +1,4 @@
-Sopel will accept formatted IRC messages. You just need to put IRC colour codes in your bot.say/bot.action messages.
+Sopel will accept formatted IRC messages. You just need to put IRC colour codes in your `bot.say`/`bot.action` strings.
 
 ## Colours
 Sopel accepts strings with colours written like this: `\x03XX,YY` at the beginning of the text you want coloured and `\x03` at the end. for example, `\x0309,01This is some text\x03` would produce ![Green text on a black background showing "This is some text"](http://puu.sh/qKBZS/46144c4c05.png).
