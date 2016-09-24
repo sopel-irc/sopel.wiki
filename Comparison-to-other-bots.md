@@ -7,16 +7,16 @@ This is an incomplete comparison of Willie, jenni, phenny, Supybot, and eggdrop.
 | OS Support                       | Cross-platform   | Linux            | ?                | Cross-platform   | Cross-platform   |
 | License                          | EFLv2            | EFLv2            | EFLv2            | BSD 2-clause     | GPL              |
 | Last stable release              | 4.4.1; May 2014 | [N/A](#note1) | [N/A](#note1)    | 0.83.4.1; September 2012 | 1.6.21; October 2011 |
-| Download sources                 | Fedora repos, AUR, PyPI, Git, tarball | Git, tarball | Git, tarball | Multiple Linux distro repos, Git, tarball | Multiple Linux distro repos, CVS, tarball |
+| Download sources                 | Fedora repos, AUR, PyPI, Git, tarball | Git, tarball | Git, tarball | Multiple Linux distro repos, Git, tarball | Multiple Linux distro repos, Git, tarball |
 | Unicode support                  | Yes              | Limited          | Limited          | ?                | Limited               |
 | Dynamic module reloading         | Yes              | Yes              | Yes              | Yes              | Yes                |
 | Documented module API            | [Online](http://willie.dftba.net/docs) and in package | No | No | In package | No            |
 | API usability                    | Very simple, IDE friendly | Very simple | Very simple  | Complex, IDE friendly | Complex     |
-| SSL support                      | Yes              | No               | No               | Yes              | With patch       |
+| SSL support                      | Yes              | No               | No               | Yes              | Yes       |
 | Quickstart wizard                | Yes              | No               | No               | Yes              | No               |
 | Configuration                    | INI-like, dynamic | Python, static  | Python, static   | Flat text        | Flat text        |
 | Daemonizable                     | Yes              | No               | No               | Yes              | ?                |
-| Daemonizable with systemd        | Yes              | No               | No               | No               | No               |
+| Daemonizable with systemd        | Yes              | No               | No               | No               | Yes              |
 | Persistent user/channel settings database | Yes     | No               | No               | Yes              | No               |
 | Safe inter-module communication  | Yes              | No               | No               | ?                | No               |
 | RFC-compliant nick comparison    | Yes              | No               | No               | ?                | ?                |
@@ -27,8 +27,8 @@ This is an incomplete comparison of Willie, jenni, phenny, Supybot, and eggdrop.
 | Unit testing system for core functionality | Yes    | No               | No               | ?                | ?                |
 | Unit testing system for user modules | Yes          | No               | No               | ?                | ?                |
 | Block Disruptive Users           | [Yes](https://github.com/embolalia/willie/wiki/Making-Willie-ignore-people) | [Yes](https://github.com/myano/jenni/wiki/Blocks) | No | ? | ? |
-| [IRCv3](http://ircv3.org) support (including SASL authentication) | Yes | No | No | No     | No               |
-| IPv6                             | Yes | No          | No               | Yes              | ?                |
+| [IRCv3](http://ircv3.org) support (including SASL authentication) | Yes | No | No | No     | With third-party scripts               |
+| IPv6                             | Yes | No          | No               | Yes              | Yes                |
 
 1. <a name=note1 />phenny and jenni do not have discrete versioned releases. They are available as git repos or snapshot tarballs only.
 2. <a name=note2 />Support is available in development, and is to be included in the next release.
