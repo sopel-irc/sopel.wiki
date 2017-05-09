@@ -48,7 +48,7 @@ the message came from, and `url` is the result from the search.
 ## URL info functions
 
 One of the things that the memory system enables is advanced URL information.
-For example, Sopel will respond to a link to a YouTube video with the not just
+For example, Sopel will respond to a link to a YouTube video with not just
 the title, but the uploader, the time it was uploaded, the duration, and more.
 This part is simple enough. Where it gets interesting, though, is that Sopel
 will also do this in response to a *shortened* link, or other redirect link, to
