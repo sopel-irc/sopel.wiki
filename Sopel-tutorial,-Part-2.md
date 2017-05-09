@@ -57,7 +57,7 @@ def echo(bot, trigger):
 
 There are a few new concepts here. One is that I've imported the decorator a
 bit differently. This is pretty standard in Python. You could also do
-`from sopel.module import command`, and then just do `@command` for the
+`from sopel.module import commands`, and then just do `@commands` for the
 decorator. They all work the same way. I've also given it two arguments. As you
 might expect, this means it'll respond to either `.echo` or `.repeat`.
 
