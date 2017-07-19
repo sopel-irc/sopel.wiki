@@ -1,7 +1,4 @@
-This page contains documentation for all modules within Willie's main
-modules directory. If you have added modules without rebuilding the
-documentation, or are using a secondary modules directory, those modules
-will not be shown here.
+This page contains documentation for all modules within sopel's main modules directory. If you have added modules without rebuilding the documentation, or are using a secondary modules directory, those modules will not be shown here.
 
 Modules
 =======
@@ -10,7 +7,7 @@ github
 | [github] | example | purpose |
 | -------- | ------- | ------- |
 | oauth_token | 5868e7af57496cc3ae255868e7af57496cc3ae25 | The OAuth token to connect to your github repo |
-| repo | embolalia/willie | The GitHub repo you're working from. |
+| repo | sopel-irc/sopel/ | The GitHub repo you're working from. |
 radio
 -----
 | [radio] | example | purpose |
@@ -43,7 +40,7 @@ bucket
 ------
 It is highly recommended that you run the configuration utility on this
 module, as it will handle creating an initializing your database. More
-information on this module at https://github.com/embolalia/willie/wiki/The-Bucket-Module:-User-and-Bot-Owner-Documentation
+information on this module at https://github.com/sopel-irc/sopel/wiki/The-Bucket-Module:-User-and-Bot-Owner-Documentation
 
 | [bucket] | example | purpose |
 | -------- | ------- | ------- |
@@ -51,8 +48,8 @@ information on this module at https://github.com/embolalia/willie/wiki/The-Bucke
 | db_user | bucket | The username to log into the MySQL database |
 | db_pass | hunter2 | The password for the MySQL database |
 | db_name | bucket | The name of the database you will use |
-| literal_path | /home/willie/www/bucket | The path in which to store output of the literal command |
-| literal_baseurl | http://example.net/~willie/bucket | The base URL for literal output |
+| literal_path | /home/sopel/www/bucket | The path in which to store output of the literal command |
+| literal_baseurl | http://example.net/~sopel/bucket | The base URL for literal output |
 bugzilla
 --------
 | [bugzilla] | example | purpose |
@@ -62,5 +59,5 @@ meetbot
 -------
 | [meetbot] | example | purpose |
 | --------- | ------- | ------- |
-| meeting_log_path | /home/willie/www/meetings | Path to meeting logs storage directory (should be an absolute path, accessible on a webserver) |
-| meeting_log_baseurl | http://example.com/~willie/meetings | Base URL for the meeting logs directory |
+| meeting_log_path | /home/sopel/www/meetings | Path to meeting logs storage directory (should be an absolute path, accessible on a webserver) |
+| meeting_log_baseurl | http://example.com/~sopel/meetings | Base URL for the meeting logs directory |
