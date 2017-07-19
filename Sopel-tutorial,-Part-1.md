@@ -1,4 +1,4 @@
-#Sopel Tutorial Part 1: Installation and first run
+## Sopel Tutorial Part 1: Installation and first run
 
 **NOTE: This tutorial is being updated for 6.0. Most of it will work with 5.4.1
 or above, but below 6.0 you may need to replace "sopel" with "willie" in some
