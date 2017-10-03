@@ -1,1 +1,0 @@
-Since Bucket is no longer included in the default modules, the documentation for it has been moved [here](https://github.com/embolalia/willie-extras/wiki/The-Bucket-Module:-User-and-Bot-Owner-Documentation)
