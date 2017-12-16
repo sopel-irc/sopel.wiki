@@ -1,6 +1,6 @@
 ### This list is very very out of date
 
-It is not maintained. The best way to get the list of available commands is with the `.command` command.
+It is not maintained. The best way to get the list of available commands is with the `.commands` command.
 
 Help on individual commands can be invoked by using `.help` and the command name (without the dot on the command name).
 
