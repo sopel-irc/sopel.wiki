@@ -1,8 +1,8 @@
 Sometimes, you might want to have meetings, and meetbot is here so you won't need to manually write down everything that was discussed. It simply does that for you.
 
-The meetbot module is available in Willie, and is rather simple to use. It was inspired by [Debian's Meetbot](http://wiki.debian.org/MeetBot/) and is almost identical in functionality and commands.
+The meetbot module is available in Sopel, and is rather simple to use. It was inspired by [Debian's Meetbot](http://wiki.debian.org/MeetBot/) and is almost identical in functionality and commands.
 ## Making and running a meeting - a complete tutorial
-To make a meeting, first pick a quiet channel (and make sure Willie is there) which is not the main network channel. Then, use the `.startmeeting`  command. When called without an argument (like in the previous example), the meeting will not have a title. If you want a title for the meeting, you can supply it as an argument, like this: `.startmeeting Board Meeting`.
+To make a meeting, first pick a quiet channel (and make sure Sopel is there) which is not the main network channel. Then, use the `.startmeeting`  command. When called without an argument (like in the previous example), the meeting will not have a title. If you want a title for the meeting, you can supply it as an argument, like this: `.startmeeting Board Meeting`.
 
 The first stage of each well organized meeting should be doing a roll call, making sure everyone needed is present. Since more than one subject can be set for a meeting, and a roll call is the first subject in our example, change the subject using `.subject Roll Call`.
 
@@ -14,7 +14,7 @@ Now that you are done with the roll call, you can move to the first subject on t
 
 After discussing all subjects on the meeting agenda, it is advised the last subject will be "Open Floor", to give time for people to raise misc. concerns, questions and so on.
 
-When it's time to end the meeting, simply use `.endmeeting` to end it. Willie will supply a link to the meeting summary, which will contain all subjects, informational items and links neatly organized for later reference, as well as a link to a plain text full log of the meeting.
+When it's time to end the meeting, simply use `.endmeeting` to end it. Sopel will supply a link to the meeting summary, which will contain all subjects, informational items and links neatly organized for later reference, as well as a link to a plain text full log of the meeting.
  
 ## Meetbot Commands Summary
 We don't expect you to remember all commands from the top of your head, so this cheat sheet might be useful:
