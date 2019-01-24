@@ -1,1 +1,2 @@
-Sopel's wiki articles are being moved to [our website](https://sopel.chat/) in a forthcoming update.
+Sopel's wiki articles were migrated to <https://sopel.chat/>. You can find them
+in the "Tutorials", "Usage", and "Appendix" links at the top of the page.

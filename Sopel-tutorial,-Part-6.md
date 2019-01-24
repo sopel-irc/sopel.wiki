@@ -1,1 +1,1 @@
-Sopel's tutorials are being moved to [our website](https://sopel.chat/) in a forthcoming update.
+This tutorial was moved to https://sopel.chat/tutorials/part-6-packaging-and-distributing-modules/
