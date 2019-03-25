@@ -1,1 +1,1 @@
-This tutorial was moved to https://sopel.chat/tutorials/part-1-installation/
+This tutorial was moved to https://sopel.chat/usage/installing/

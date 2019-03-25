@@ -1,1 +1,1 @@
-This tutorial was moved to https://sopel.chat/tutorials/part-5-the-help-command/
+This tutorial was moved to https://sopel.chat/tutorials/part-4-the-help-command/
